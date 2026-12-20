@@ -1,0 +1,148 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4060 Laptop GPU
+
+WINDOW (960, 540)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (0.6, 0.0), Y: (0.0, 0.6), O: (0.0, 0.0)]
+PASS | window (960, 540)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+WINDOW (1280, 720)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (0.8, 0.0), Y: (0.0, 0.8), O: (0.0, 0.0)]
+PASS | window (1280, 720)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+WINDOW (1024, 768)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (0.64, 0.0), Y: (0.0, 0.64), O: (0.0, 0.0)]
+PASS | window (1024, 768)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+WINDOW (1366, 768)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (0.853125, 0.0), Y: (0.0, 0.853333), O: (0.0, 0.0)]
+PASS | window (1366, 768)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+WINDOW (1776, 740)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (0.821875, 0.0), Y: (0.0, 0.822222), O: (0.0, 0.0)]
+PASS | window (1776, 740)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+WINDOW (1920, 1080)  canvas [P: (0.0, 0.0), S: (1600.0, 900.0)] scale [X: (1.2, 0.0), Y: (0.0, 1.2), O: (0.0, 0.0)]
+PASS | window (1920, 1080)
+PASS | kept canvas
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | ground roundtrip
+PASS | pick flint
+PASS | pick sticks
+PASS | pick grass
+PASS | enter bag
+PASS | kept buttons inside page
+PASS | exit bag
+PASS | enter craft
+PASS | kept buttons inside page
+PASS | exit craft
+PASS | enter map
+PASS | kept buttons inside page
+PASS | exit map
+PASS | enter guide
+PASS | kept buttons inside page
+PASS | exit guide
+PASS | enter bio
+PASS | kept buttons inside page
+PASS | exit bio
+RESIZE CHECKS 138 failed false

@@ -1,0 +1,19 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4060 Laptop GPU
+
+PASS | initial bag
+PASS | open nearby shelf
+PASS | next page
+PASS | previous page
+PASS | right click one
+PASS | left click a stack
+PASS | back to item
+PASS | take remaining seeds
+PASS | time paused throughout
+PASS | toggle to description
+PASS | chest
+PASS | matched seeds stored, held tools kept
+PASS | retrieve contents
+PASS | restore combined stacks
+PASS | clean state on reopening bag
+GROUND UI 15 failed false

@@ -1,0 +1,6 @@
+baseline 1  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=90.089 median ms=12.424 p95 ms=66.651
+baseline 2  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=104.587 median ms=12.151 p95 ms=71.043
+baseline 3  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=92.692 median ms=13.401 p95 ms=65.749
+revised 1  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=27.422 median ms=4.814 p95 ms=20.651
+revised 2  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=27.058 median ms=5.36 p95 ms=21.137
+revised 3  AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=32.446 median ms=4.972 p95 ms=21.313

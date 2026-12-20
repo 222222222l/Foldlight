@@ -1,0 +1,455 @@
+{
+  "engine": "4.8.stable.official.6b1d9928d",
+  "full_year": true,
+  "additional_seeds": true,
+  "additional_routes": true,
+  "graphics": true,
+  "compatibility": true,
+  "soak": true,
+  "results": [
+    {
+      "test": "book_check",
+      "seconds": 0.29,
+      "result": "PASS",
+      "output": "FOLDLIGHT: 12 heroes, 104 items, 91 recipes, 55 sites, 36 creatures, 27 resources."
+    },
+    {
+      "test": "catalog",
+      "seconds": 0.47,
+      "result": "PASS",
+      "output": "CATALOG 91 plans 16 dishes 12 travelers"
+    },
+    {
+      "test": "land_check",
+      "seconds": 0.84,
+      "result": "PASS",
+      "output": "underworld 3 end (23.85, -24.3)"
+    },
+    {
+      "test": "workshop_check",
+      "seconds": 1.11,
+      "result": "PASS",
+      "output": "PASS | 12 heroes, inventory, invalid/valid placement, stations, overflow, transfers, trading, rot, double claim"
+    },
+    {
+      "test": "trail",
+      "seconds": 0.46,
+      "result": "PASS",
+      "output": "PASS first loop, bag [{ \"id\": \"berry\", \"n\": 3, \"dur\": 0, \"fresh\": 540.0 }, { \"id\": \"bread\", \"n\": 1, \"dur\": 0, \"fresh\": 1620.0 }, { \"id\": \"coin\", \"n\": 3, \"dur\": 0, \"fresh\": 0.0 }, { \""
+    },
+    {
+      "test": "survival",
+      "seconds": 0.74,
+      "result": "PASS",
+      "output": "PASS | darkness, lantern, starvation, rain, winter clothing, sleep, death, gravestone, save recovery, revival and permadeath"
+    },
+    {
+      "test": "storage",
+      "seconds": 2.59,
+      "result": "PASS",
+      "output": "STORAGE CHECKS 98 errors=0"
+    },
+    {
+      "test": "ground",
+      "seconds": 1.2,
+      "result": "PASS",
+      "output": "GROUND checks=1633 errors=0"
+    },
+    {
+      "test": "directions",
+      "seconds": 2.22,
+      "result": "PASS",
+      "output": "DIRECTIONS checks=381 errors=0"
+    },
+    {
+      "test": "soak",
+      "seconds": 90.21,
+      "result": "PASS",
+      "output": "SOAK cycles=24 frames=13463 checks=324 errors=0"
+    },
+    {
+      "test": "homestead",
+      "seconds": 0.84,
+      "result": "PASS",
+      "output": "HOMESTEAD 766 recipes=91 combo_meals=16 failed=false"
+    },
+    {
+      "test": "pasture",
+      "seconds": 1.02,
+      "result": "PASS",
+      "output": "PASTURE CHECKS 173 errors=0"
+    },
+    {
+      "test": "talents",
+      "seconds": 4.72,
+      "result": "PASS",
+      "output": "TALENT CHECKS 643 errors=0"
+    },
+    {
+      "test": "community",
+      "seconds": 0.55,
+      "result": "PASS",
+      "output": "COMMUNITY checks=150 residents=12 resident rewards=12 types encountered=26 failed=false"
+    },
+    {
+      "test": "post",
+      "seconds": 1.11,
+      "result": "PASS",
+      "output": "POST CHECKS 261 replies=12 failed=0"
+    },
+    {
+      "test": "encounter",
+      "seconds": 2.03,
+      "result": "PASS",
+      "output": "ENCOUNTERS | 124 checks, 0 errors"
+    },
+    {
+      "test": "path_grid",
+      "seconds": 1.29,
+      "result": "PASS",
+      "output": "NAV GRID CHECK cells=132160 mismatched=0 worst_grid_us=594"
+    },
+    {
+      "test": "approaches",
+      "seconds": 2.13,
+      "result": "PASS",
+      "output": "CROSSINGS 400 background=3480 max_steps=171 blocked=0"
+    },
+    {
+      "test": "paths",
+      "seconds": 1.85,
+      "result": "PASS",
+      "output": "AUTOWALK checks=64 blocked=0 max steps=453 max path time ms=34.798 median ms=6.66 p95 ms=28.994"
+    },
+    {
+      "test": "expedition",
+      "seconds": 3.24,
+      "result": "PASS",
+      "output": "EXPEDITION seed=2026 checks=127 failed=false"
+    },
+    {
+      "test": "journeys",
+      "seconds": 3.06,
+      "result": "PASS",
+      "output": "JOURNEYS seed=2026 passes=180 ticks=4629 failed=false"
+    },
+    {
+      "test": "marine",
+      "seconds": 2.87,
+      "result": "PASS",
+      "output": "TIDE CHECKS 564 errors=0"
+    },
+    {
+      "test": "journeys-1",
+      "seconds": 3.05,
+      "result": "PASS",
+      "output": "JOURNEYS seed=1 passes=181 ticks=4737 failed=false"
+    },
+    {
+      "test": "journeys-22",
+      "seconds": 3.24,
+      "result": "PASS",
+      "output": "JOURNEYS seed=22 passes=180 ticks=4662 failed=false"
+    },
+    {
+      "test": "journeys-97",
+      "seconds": 3.14,
+      "result": "PASS",
+      "output": "JOURNEYS seed=97 passes=180 ticks=4620 failed=false"
+    },
+    {
+      "test": "journeys-8832",
+      "seconds": 2.96,
+      "result": "PASS",
+      "output": "JOURNEYS seed=8832 passes=181 ticks=4733 failed=false"
+    },
+    {
+      "test": "journeys-133792",
+      "seconds": 3.05,
+      "result": "PASS",
+      "output": "JOURNEYS seed=133792 passes=180 ticks=4650 failed=false"
+    },
+    {
+      "test": "journeys-202612",
+      "seconds": 3.05,
+      "result": "PASS",
+      "output": "JOURNEYS seed=202612 passes=180 ticks=4599 failed=false"
+    },
+    {
+      "test": "journeys-7456789",
+      "seconds": 3.05,
+      "result": "PASS",
+      "output": "JOURNEYS seed=7456789 passes=180 ticks=4551 failed=false"
+    },
+    {
+      "test": "journeys-999999999",
+      "seconds": 3.05,
+      "result": "PASS",
+      "output": "JOURNEYS seed=999999999 passes=181 ticks=4710 failed=false"
+    },
+    {
+      "test": "year",
+      "seconds": 65.78,
+      "result": "PASS",
+      "output": "EXPEDITION seed=2026 checks=4309 failed=false"
+    },
+    {
+      "test": "route-1",
+      "seconds": 3.33,
+      "result": "PASS",
+      "output": "EXPEDITION seed=1 checks=127 failed=false"
+    },
+    {
+      "test": "route-22",
+      "seconds": 3.42,
+      "result": "PASS",
+      "output": "EXPEDITION seed=22 checks=127 failed=false"
+    },
+    {
+      "test": "route-97",
+      "seconds": 3.42,
+      "result": "PASS",
+      "output": "EXPEDITION seed=97 checks=127 failed=false"
+    },
+    {
+      "test": "route-8832",
+      "seconds": 3.14,
+      "result": "PASS",
+      "output": "EXPEDITION seed=8832 checks=127 failed=false"
+    },
+    {
+      "test": "route-133792",
+      "seconds": 3.42,
+      "result": "PASS",
+      "output": "EXPEDITION seed=133792 checks=127 failed=false"
+    },
+    {
+      "test": "route-202612",
+      "seconds": 3.23,
+      "result": "PASS",
+      "output": "EXPEDITION seed=202612 checks=127 failed=false"
+    },
+    {
+      "test": "route-7456789",
+      "seconds": 3.24,
+      "result": "PASS",
+      "output": "EXPEDITION seed=7456789 checks=127 failed=false"
+    },
+    {
+      "test": "route-999999999",
+      "seconds": 3.33,
+      "result": "PASS",
+      "output": "EXPEDITION seed=999999999 checks=127 failed=false"
+    },
+    {
+      "test": "route-31415",
+      "seconds": 2.4,
+      "result": "PASS",
+      "output": "EXPEDITION seed=31415 checks=127 failed=false"
+    },
+    {
+      "test": "route-1103",
+      "seconds": 2.4,
+      "result": "PASS",
+      "output": "EXPEDITION seed=1103 checks=127 failed=false"
+    },
+    {
+      "test": "route-888",
+      "seconds": 2.22,
+      "result": "PASS",
+      "output": "EXPEDITION seed=888 checks=127 failed=false"
+    },
+    {
+      "test": "route-17",
+      "seconds": 2.4,
+      "result": "PASS",
+      "output": "EXPEDITION seed=17 checks=127 failed=false"
+    },
+    {
+      "test": "route-16801",
+      "seconds": 2.31,
+      "result": "PASS",
+      "output": "EXPEDITION seed=16801 checks=127 failed=false"
+    },
+    {
+      "test": "route-888888",
+      "seconds": 2.5,
+      "result": "PASS",
+      "output": "EXPEDITION seed=888888 checks=127 failed=false"
+    },
+    {
+      "test": "route-220187",
+      "seconds": 2.22,
+      "result": "PASS",
+      "output": "EXPEDITION seed=220187 checks=127 failed=false"
+    },
+    {
+      "test": "route-72",
+      "seconds": 2.4,
+      "result": "PASS",
+      "output": "EXPEDITION seed=72 checks=127 failed=false"
+    },
+    {
+      "test": "route-300000",
+      "seconds": 2.31,
+      "result": "PASS",
+      "output": "EXPEDITION seed=300000 checks=127 failed=false"
+    },
+    {
+      "test": "route-56210",
+      "seconds": 2.31,
+      "result": "PASS",
+      "output": "EXPEDITION seed=56210 checks=127 failed=false"
+    },
+    {
+      "test": "route-7654321",
+      "seconds": 2.31,
+      "result": "PASS",
+      "output": "EXPEDITION seed=7654321 checks=127 failed=false"
+    },
+    {
+      "test": "route-321",
+      "seconds": 2.31,
+      "result": "PASS",
+      "output": "EXPEDITION seed=321 checks=127 failed=false"
+    },
+    {
+      "test": "route-202619",
+      "seconds": 2.21,
+      "result": "PASS",
+      "output": "EXPEDITION seed=202619 checks=127 failed=false"
+    },
+    {
+      "test": "route-202620",
+      "seconds": 2.41,
+      "result": "PASS",
+      "output": "EXPEDITION seed=202620 checks=127 failed=false"
+    },
+    {
+      "test": "route-202621",
+      "seconds": 2.4,
+      "result": "PASS",
+      "output": "EXPEDITION seed=202621 checks=127 failed=false"
+    },
+    {
+      "test": "listen",
+      "seconds": 3.06,
+      "result": "PASS",
+      "output": "AUDIO CHECKS 71 failed false"
+    },
+    {
+      "test": "exit",
+      "seconds": 1.85,
+      "result": "PASS",
+      "output": "EXPLICIT EXIT CHECK"
+    },
+    {
+      "test": "alternate_ui",
+      "seconds": 7.89,
+      "result": "PASS",
+      "output": "INPUT CHECKS 22 failed false"
+    },
+    {
+      "test": "alternate_islands",
+      "seconds": 9.65,
+      "result": "PASS",
+      "output": "ISLANDS UI 13 failed false"
+    },
+    {
+      "test": "alternate_directions",
+      "seconds": 6.25,
+      "result": "PASS",
+      "output": "DIRECTIONS UI 35 failed false"
+    },
+    {
+      "test": "ui_run",
+      "seconds": 7.47,
+      "result": "PASS",
+      "output": "INPUT CHECKS 22 failed false"
+    },
+    {
+      "test": "ground_run",
+      "seconds": 3.64,
+      "result": "PASS",
+      "output": "GROUND UI 15 failed false"
+    },
+    {
+      "test": "directions_run",
+      "seconds": 5.94,
+      "result": "PASS",
+      "output": "DIRECTIONS UI 35 failed false"
+    },
+    {
+      "test": "orders_run",
+      "seconds": 3.65,
+      "result": "PASS",
+      "output": "ORDERS UI 17 failed false"
+    },
+    {
+      "test": "pasture_run",
+      "seconds": 3.94,
+      "result": "PASS",
+      "output": "PASTURE UI 34 failed false"
+    },
+    {
+      "test": "talents_run",
+      "seconds": 6.32,
+      "result": "PASS",
+      "output": "TRAVELER UI 41 failed false"
+    },
+    {
+      "test": "options_run",
+      "seconds": 4.98,
+      "result": "PASS",
+      "output": "OPTIONS UI 42 failed false"
+    },
+    {
+      "test": "village_run",
+      "seconds": 4.88,
+      "result": "PASS",
+      "output": "VILLAGE UI 8 failed false"
+    },
+    {
+      "test": "kitchen_run",
+      "seconds": 5.24,
+      "result": "PASS",
+      "output": "KITCHEN UI 8 failed false"
+    },
+    {
+      "test": "post_run",
+      "seconds": 4.23,
+      "result": "PASS",
+      "output": "POST UI 7 failed false"
+    },
+    {
+      "test": "letters_run",
+      "seconds": 6.5,
+      "result": "PASS",
+      "output": "LETTERS UI 16 failed false"
+    },
+    {
+      "test": "tides_run",
+      "seconds": 9.08,
+      "result": "PASS",
+      "output": "ISLANDS UI 13 failed false"
+    },
+    {
+      "test": "resolutions",
+      "seconds": 4.77,
+      "result": "PASS",
+      "output": "RESIZE CHECKS 138 failed false"
+    },
+    {
+      "test": "hinges",
+      "seconds": 5.44,
+      "result": "PASS",
+      "output": "HINGES 100 failed false"
+    },
+    {
+      "test": "benchmark",
+      "seconds": 17.71,
+      "result": "PASS",
+      "output": "RENDER CHECK failures=0"
+    }
+  ]
+}

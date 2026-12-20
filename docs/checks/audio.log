@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+cover frames=20480 rms=0.07692 peak=0.23976
+river frames=16384 rms=0.0695 peak=0.18423
+overlap frames=20480 rms=0.14549 peak=0.66397
+ocean frames=16384 rms=0.09437 peak=0.32701
+fight frames=16384 rms=0.11059 peak=0.47374
+mute frames=12288 rms=0.0 peak=0.0
+AUDIO CHECKS 71 failed false

@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Starting seed=2026 at (0.0, 0.8)  禾苗  normal, calendar=true
+Gathered { "berry": 3, "bread": 1, "coin": 3, "twig": 2, "flint": 4, "grass": 21, "log": 17, "cone": 5, "pick": 1, "sap": 3, "stone": 9, "gold": 6, "herb": 10, "seed": 5 }
+Built fire at (-1.49, 0.27) after 55.8
+Built bench at (1.76, 0.54) after 55.8
+Built forge at (-0.02, 2.77) after 55.8
+Ready to travel { "berry": 3, "bread": 1, "coin": 3, "axe": 1, "flint": 4, "grass": 8, "log": 3, "cone": 5, "pick": 1, "sap": 3, "salve": 5, "seed": 5 } at (0.128367, 0.819315) health=110.7383 day=1 hour=0.26166666666666
+Village farm [3509, 3510] at (-1.207618, -14.48484) bag { "berry": 3, "bread": 1, "coin": 3, "axe": 1, "flint": 6, "grass": 2, "log": 3, "pick": 1, "sap": 5, "salve": 5, "stone": 6, "veg": 2, "seed": 5 }
+Used shrine summon at (-50.50908, -16.92617) hp=112.3 time=103.7
+Fight stag hp=104.573700000001 weapon=sword seals=1 t=95.6999999999958
+Day 2 season=0 hp=111.9 food=117.4 mind=150.0 position=(-1.473397, -14.47155) carrots=2 sword=114.0 kills=10
+Day 3 season=0 hp=120.0 food=121.4 mind=150.0 position=(-1.473397, -14.47155) carrots=20 sword=114.0 kills=10
+Day 4 season=0 hp=110.9 food=107.3 mind=150.0 position=(-1.075897, -14.43227) carrots=27 sword=110.0 kills=12
+Day 5 season=0 hp=106.0 food=110.3 mind=150.0 position=(-1.075897, -14.43227) carrots=43 sword=110.0 kills=12
+Day 6 season=0 hp=120.0 food=113.3 mind=150.0 position=(-1.075897, -14.43227) carrots=49 sword=110.0 kills=12
+Day 7 season=1 hp=114.6 food=116.3 mind=150.0 position=(-0.919302, -14.48081) carrots=45 sword=104.0 kills=15
+Used shrine summon at (19.3419, -51.85308) hp=115.0 time=1628.3
+Fight bear hp=115.445940000004 weapon=sword seals=2 t=1622.57999999967
+Day 8 season=1 hp=120.0 food=118.7 mind=150.0 position=(-1.275848, -14.47758) carrots=61 sword=91.0 kills=16
+Day 9 season=1 hp=120.0 food=115.7 mind=147.4 position=(-1.275848, -14.47758) carrots=87 sword=91.0 kills=16
+Day 10 season=1 hp=110.4 food=122.6 mind=150.0 position=(-1.398044, -14.4105) carrots=47 sword=83.0 kills=20
+Day 11 season=1 hp=120.0 food=108.6 mind=150.0 position=(-1.398044, -14.4105) carrots=64 sword=83.0 kills=20
+Day 12 season=1 hp=102.5 food=111.6 mind=150.0 position=(-1.003479, -14.29451) carrots=60 sword=75.0 kills=24
+Day 13 season=2 hp=120.0 food=114.6 mind=150.0 position=(-1.003479, -14.29451) carrots=56 sword=75.0 kills=24
+Repaired sword to 140 at (0.011733, 0.935858)
+Used gate layer at (0.0, 0.0) hp=120.0 time=3252.2
+Used shrine summon at (24.30359, -24.76296) hp=120.0 time=3259.0
+Fight raven hp=110.5552 weapon=sword seals=3 t=3255.05999999832
+Used exit layer at (-19.0, 16.8) hp=110.9 time=3276.7
+Day 14 season=2 hp=120.0 food=116.5 mind=150.0 position=(-1.105889, -14.41891) carrots=63 sword=114.0 kills=33
+Day 15 season=2 hp=91.9 food=119.5 mind=150.0 position=(-1.101855, -14.35812) carrots=59 sword=104.0 kills=38
+Day 16 season=2 hp=115.0 food=122.5 mind=150.0 position=(-1.101855, -14.35812) carrots=55 sword=104.0 kills=38
+Day 17 season=2 hp=120.0 food=108.5 mind=150.0 position=(-1.101855, -14.35812) carrots=72 sword=104.0 kills=38
+Day 18 season=2 hp=103.9 food=116.5 mind=146.9 position=(-1.367867, -14.08636) carrots=97 sword=92.0 kills=44
+Day 19 season=3 hp=119.8 food=117.5 mind=146.3 position=(-1.305041, -14.44084) carrots=101 sword=92.0 kills=44
+Used shrine summon at (-15.62253, 53.4267) hp=120.0 time=4874.0
+Fight scorpion hp=120.0 weapon=sword seals=4 t=4867.35999999703
+Used tower victory at (5.761274, -13.59648) hp=120.0 time=4896.1
+Day 20 season=3 hp=120.0 food=116.9 mind=146.6 position=(-1.190771, -14.14198) carrots=85 sword=74.0 kills=48
+Day 21 season=3 hp=120.0 food=117.9 mind=146.0 position=(-1.479279, -14.34158) carrots=79 sword=62.0 kills=54
+Day 22 season=3 hp=120.0 food=107.9 mind=150.0 position=(-1.479279, -14.34158) carrots=64 sword=62.0 kills=54
+Day 23 season=3 hp=120.0 food=108.9 mind=150.0 position=(-1.479279, -14.34158) carrots=78 sword=62.0 kills=54
+Day 24 season=3 hp=120.0 food=109.8 mind=150.0 position=(-0.937637, -14.42706) carrots=72 sword=50.0 kills=60
+Day 25 season=0 hp=120.0 food=117.8 mind=150.0 position=(-0.937637, -14.42706) carrots=50 sword=50.0 kills=60
+Calendar stats weather { 0: true, 1: true, 3: true, 5: true, 2: true, 4: true } seasons { 0: true, 1: true, 2: true, 3: true } wolf alerts 8 ticks 82468
+TRAIL STATS { "harvest": 38, "kills": 60, "craft": 26, "build": 7, "death": 0, "fish": 0, "distance": 932.764086212963, "food": 106, "sleep": 0 } hp=120.0 food=117.839062963105 day=25 elapsed=6465.22999999566 salves=5 special={ "冠角鹿": true, "雷击": true, "霜脊熊": true, "噬夜墨羽": true, "金甲蝎": true }
+EXPEDITION seed=2026 checks=4309 failed=false

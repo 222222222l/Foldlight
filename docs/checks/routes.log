@@ -1,0 +1,172 @@
+expedition
+TRAIL STATS { "harvest": 29, "kills": 14, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 642.811305724084, "food": 1, "sleep": 0 } hp=100.035 food=113.036888888895 day=1 elapsed=167.250000000007 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=2026 checks=127 failed=false
+
+journeys
+LETTER 0 won in 23.8499999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.349999999999 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 48.7999999999972 seconds. hp=112.4416 harvest=1 kills=1 builds=0
+JOURNEYS seed=2026 passes=180 ticks=4629 failed=false
+
+journeys-1
+LETTER 0 won in 25.2999999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.6999999999989 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 50.9499999999971 seconds. hp=116.2489 harvest=1 kills=1 builds=0
+JOURNEYS seed=1 passes=181 ticks=4737 failed=false
+
+journeys-22
+LETTER 0 won in 24.5999999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.8499999999989 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 48.4499999999973 seconds. hp=102.4209 harvest=1 kills=1 builds=0
+JOURNEYS seed=22 passes=180 ticks=4662 failed=false
+
+journeys-97
+LETTER 0 won in 25.8499999999985 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.349999999999 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 44.3499999999975 seconds. hp=113.3933 harvest=1 kills=1 builds=0
+JOURNEYS seed=97 passes=180 ticks=4620 failed=false
+
+journeys-8832
+LETTER 0 won in 25.4999999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.5499999999989 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 50.4999999999971 seconds. hp=116.2282 harvest=1 kills=1 builds=0
+JOURNEYS seed=8832 passes=181 ticks=4733 failed=false
+
+journeys-133792
+LETTER 0 won in 25.0499999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.4999999999989 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 47.2999999999973 seconds. hp=105.4485 harvest=1 kills=1 builds=0
+JOURNEYS seed=133792 passes=180 ticks=4650 failed=false
+
+journeys-202612
+LETTER 0 won in 25.0499999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.149999999999 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 45.0999999999974 seconds. hp=113.4278 harvest=1 kills=1 builds=0
+JOURNEYS seed=202612 passes=180 ticks=4599 failed=false
+
+journeys-7456789
+LETTER 0 won in 25.0999999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 17.999999999999 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 42.7499999999976 seconds. hp=113.414 harvest=1 kills=1 builds=0
+JOURNEYS seed=7456789 passes=180 ticks=4551 failed=false
+
+journeys-999999999
+LETTER 0 won in 25.1499999999986 seconds. hp=120.0 harvest=3 kills=0 builds=0
+LETTER 1 won in 18.5499999999989 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 2 won in 1.34999999999992 seconds. hp=120.0 harvest=0 kills=0 builds=0
+LETTER 3 won in 112.450000000026 seconds. hp=108.207 harvest=0 kills=12 builds=0
+LETTER 4 won in 50.0499999999972 seconds. hp=101.2006 harvest=1 kills=1 builds=0
+JOURNEYS seed=999999999 passes=181 ticks=4710 failed=false
+
+year
+Calendar stats weather { 0: true, 1: true, 3: true, 5: true, 2: true, 4: true } seasons { 0: true, 1: true, 2: true, 3: true } wolf alerts 8 ticks 82468
+TRAIL STATS { "harvest": 38, "kills": 60, "craft": 26, "build": 7, "death": 0, "fish": 0, "distance": 932.764086212963, "food": 106, "sleep": 0 } hp=120.0 food=117.839062963105 day=25 elapsed=6465.22999999566 salves=5 special={ "冠角鹿": true, "雷击": true, "霜脊熊": true, "噬夜墨羽": true, "金甲蝎": true }
+EXPEDITION seed=2026 checks=4309 failed=false
+
+route-1
+TRAIL STATS { "harvest": 29, "kills": 15, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 658.295810619369, "food": 1, "sleep": 0 } hp=107.474400000001 food=112.117138888895 day=1 elapsed=171.000000000008 salves=1 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=1 checks=127 failed=false
+
+route-22
+TRAIL STATS { "harvest": 29, "kills": 15, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 666.714433541056, "food": 1, "sleep": 0 } hp=97.9722000000016 food=111.753138888895 day=1 elapsed=172.100000000008 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=22 checks=127 failed=false
+
+route-97
+TRAIL STATS { "harvest": 29, "kills": 13, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 708.346508635208, "food": 1, "sleep": 0 } hp=103.640000000001 food=109.813250000006 day=1 elapsed=179.35000000001 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=97 checks=127 failed=false
+
+route-8832
+TRAIL STATS { "harvest": 29, "kills": 17, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 614.907176278532, "food": 1, "sleep": 0 } hp=98.5498000000007 food=114.664416666673 day=1 elapsed=161.500000000006 salves=1 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=8832 checks=127 failed=false
+
+route-133792
+TRAIL STATS { "harvest": 29, "kills": 12, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 716.50728739053, "food": 1, "sleep": 0 } hp=99.1235000000014 food=109.158916666673 day=1 elapsed=181.45000000001 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=133792 checks=127 failed=false
+
+route-202612
+TRAIL STATS { "harvest": 29, "kills": 12, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 631.343508737162, "food": 1, "sleep": 0 } hp=95.4887000000012 food=113.572055555561 day=1 elapsed=165.450000000007 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=202612 checks=127 failed=false
+
+route-7456789
+TRAIL STATS { "harvest": 29, "kills": 13, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 671.636758897454, "food": 1, "sleep": 0 } hp=110.667100000001 food=111.74844444445 day=1 elapsed=172.150000000008 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=7456789 checks=127 failed=false
+
+route-999999999
+TRAIL STATS { "harvest": 29, "kills": 9, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 690.396419966593, "food": 1, "sleep": 0 } hp=93.488200000001 food=110.588555555562 day=1 elapsed=176.600000000009 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=999999999 checks=127 failed=false
+
+route-31415
+TRAIL STATS { "harvest": 29, "kills": 18, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 653.307253561914, "food": 1, "sleep": 0 } hp=116.587 food=112.47969444445 day=1 elapsed=169.500000000008 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=31415 checks=127 failed=false
+
+route-1103
+TRAIL STATS { "harvest": 29, "kills": 12, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 627.138653729111, "food": 1, "sleep": 0 } hp=108.396300000002 food=114.030305555561 day=1 elapsed=163.850000000006 salves=5 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=1103 checks=127 failed=false
+
+route-888
+TRAIL STATS { "harvest": 29, "kills": 16, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 592.15798195824, "food": 1, "sleep": 0 } hp=108.554500000001 food=115.792888888895 day=1 elapsed=157.350000000005 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=888 checks=127 failed=false
+
+route-17
+TRAIL STATS { "harvest": 29, "kills": 14, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 673.63363327086, "food": 1, "sleep": 0 } hp=117.174500000001 food=111.363861111117 day=1 elapsed=173.600000000009 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=17 checks=127 failed=false
+
+route-16801
+TRAIL STATS { "harvest": 29, "kills": 14, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 610.537930612452, "food": 1, "sleep": 0 } hp=94.112400000001 food=114.791527777784 day=1 elapsed=160.950000000006 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=16801 checks=127 failed=false
+
+route-888888
+TRAIL STATS { "harvest": 29, "kills": 9, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 628.372358288616, "food": 1, "sleep": 0 } hp=118.064100000001 food=113.905000000006 day=1 elapsed=164.050000000006 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=888888 checks=127 failed=false
+
+route-220187
+TRAIL STATS { "harvest": 29, "kills": 14, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 626.212985972874, "food": 1, "sleep": 0 } hp=96.1188000000008 food=114.178000000006 day=1 elapsed=163.050000000006 salves=1 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=220187 checks=127 failed=false
+
+route-72
+TRAIL STATS { "harvest": 29, "kills": 10, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 658.929343741387, "food": 1, "sleep": 0 } hp=105.1178 food=112.126527777784 day=1 elapsed=170.950000000008 salves=1 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=72 checks=127 failed=false
+
+route-300000
+TRAIL STATS { "harvest": 29, "kills": 15, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 667.888332252391, "food": 1, "sleep": 0 } hp=115.174000000001 food=111.757833333339 day=1 elapsed=172.050000000008 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=300000 checks=127 failed=false
+
+route-56210
+TRAIL STATS { "harvest": 29, "kills": 19, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 658.602122150362, "food": 1, "sleep": 0 } hp=101.674500000001 food=112.293000000006 day=1 elapsed=170.150000000008 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=56210 checks=127 failed=false
+
+route-7654321
+TRAIL STATS { "harvest": 29, "kills": 14, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 597.662567194551, "food": 1, "sleep": 0 } hp=92.091700000001 food=115.32669444445 day=1 elapsed=158.950000000005 salves=2 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=7654321 checks=127 failed=false
+
+route-321
+TRAIL STATS { "harvest": 29, "kills": 13, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 618.107148446143, "food": 1, "sleep": 0 } hp=97.1888000000013 food=114.334722222228 day=1 elapsed=162.700000000006 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=321 checks=127 failed=false
+
+route-202619
+TRAIL STATS { "harvest": 29, "kills": 17, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 605.568974891678, "food": 1, "sleep": 0 } hp=32.1479000000013 food=114.887222222228 day=1 elapsed=160.650000000006 salves=5 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=202619 checks=127 failed=false
+
+route-202620
+TRAIL STATS { "harvest": 29, "kills": 15, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 624.18594263494, "food": 1, "sleep": 0 } hp=95.3556000000002 food=114.058472222228 day=1 elapsed=163.950000000006 salves=1 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=202620 checks=127 failed=false
+
+route-202621
+TRAIL STATS { "harvest": 29, "kills": 9, "craft": 19, "build": 3, "death": 0, "fish": 0, "distance": 676.17451608181, "food": 1, "sleep": 0 } hp=111.319400000001 food=111.440777777784 day=1 elapsed=173.350000000008 salves=3 special={ "冠角鹿": true, "霜脊熊": true, "金甲蝎": true, "噬夜墨羽": true }
+EXPEDITION seed=202621 checks=127 failed=false

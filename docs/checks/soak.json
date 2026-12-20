@@ -1,0 +1,249 @@
+{
+	"checks": 324,
+	"device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+	"errors": 0,
+	"frames": 13463,
+	"samples": [
+		{
+			"cycle": 1,
+			"frames": 652,
+			"graphics_mb": 339.61,
+			"nodes": 2077,
+			"objects": 4614,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 164.93
+		},
+		{
+			"cycle": 2,
+			"frames": 1209,
+			"graphics_mb": 339.61,
+			"nodes": 2056,
+			"objects": 4612,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 165.15
+		},
+		{
+			"cycle": 3,
+			"frames": 1766,
+			"graphics_mb": 339.61,
+			"nodes": 2056,
+			"objects": 4623,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 166.35
+		},
+		{
+			"cycle": 4,
+			"frames": 2323,
+			"graphics_mb": 339.61,
+			"nodes": 2056,
+			"objects": 4636,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 166.53
+		},
+		{
+			"cycle": 5,
+			"frames": 2880,
+			"graphics_mb": 339.73,
+			"nodes": 2056,
+			"objects": 4648,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 166.82
+		},
+		{
+			"cycle": 6,
+			"frames": 3437,
+			"graphics_mb": 339.86,
+			"nodes": 2077,
+			"objects": 4682,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.08
+		},
+		{
+			"cycle": 7,
+			"frames": 3994,
+			"graphics_mb": 339.86,
+			"nodes": 2077,
+			"objects": 4685,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.1
+		},
+		{
+			"cycle": 8,
+			"frames": 4551,
+			"graphics_mb": 339.86,
+			"nodes": 2048,
+			"objects": 4659,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.09
+		},
+		{
+			"cycle": 9,
+			"frames": 5108,
+			"graphics_mb": 339.86,
+			"nodes": 2045,
+			"objects": 4658,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.1
+		},
+		{
+			"cycle": 10,
+			"frames": 5665,
+			"graphics_mb": 339.86,
+			"nodes": 2045,
+			"objects": 4661,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.25
+		},
+		{
+			"cycle": 11,
+			"frames": 6222,
+			"graphics_mb": 339.86,
+			"nodes": 2045,
+			"objects": 4664,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.3
+		},
+		{
+			"cycle": 12,
+			"frames": 6779,
+			"graphics_mb": 339.99,
+			"nodes": 2045,
+			"objects": 4670,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.62
+		},
+		{
+			"cycle": 13,
+			"frames": 7336,
+			"graphics_mb": 339.99,
+			"nodes": 2046,
+			"objects": 4671,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.64
+		},
+		{
+			"cycle": 14,
+			"frames": 7893,
+			"graphics_mb": 339.99,
+			"nodes": 2064,
+			"objects": 4689,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.7
+		},
+		{
+			"cycle": 15,
+			"frames": 8450,
+			"graphics_mb": 339.99,
+			"nodes": 2077,
+			"objects": 4702,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.75
+		},
+		{
+			"cycle": 16,
+			"frames": 9007,
+			"graphics_mb": 339.99,
+			"nodes": 2067,
+			"objects": 4692,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.71
+		},
+		{
+			"cycle": 17,
+			"frames": 9564,
+			"graphics_mb": 339.99,
+			"nodes": 2056,
+			"objects": 4681,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.67
+		},
+		{
+			"cycle": 18,
+			"frames": 10121,
+			"graphics_mb": 339.99,
+			"nodes": 2056,
+			"objects": 4681,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.66
+		},
+		{
+			"cycle": 19,
+			"frames": 10678,
+			"graphics_mb": 339.99,
+			"nodes": 2056,
+			"objects": 4681,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.67
+		},
+		{
+			"cycle": 20,
+			"frames": 11235,
+			"graphics_mb": 339.99,
+			"nodes": 2067,
+			"objects": 4692,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.71
+		},
+		{
+			"cycle": 21,
+			"frames": 11792,
+			"graphics_mb": 339.99,
+			"nodes": 2077,
+			"objects": 4702,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.75
+		},
+		{
+			"cycle": 22,
+			"frames": 12349,
+			"graphics_mb": 339.99,
+			"nodes": 2069,
+			"objects": 4694,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.71
+		},
+		{
+			"cycle": 23,
+			"frames": 12906,
+			"graphics_mb": 339.99,
+			"nodes": 2046,
+			"objects": 4671,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.64
+		},
+		{
+			"cycle": 24,
+			"frames": 13463,
+			"graphics_mb": 339.99,
+			"nodes": 2045,
+			"objects": 4670,
+			"orphans": 0,
+			"resources": 93,
+			"static_mb": 167.63
+		}
+	],
+	"seconds": 87.42
+}

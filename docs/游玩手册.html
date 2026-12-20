@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>折野长灯 / 河谷旅行手册</title>
+<style>
+:root{--ink:#202e27;--moss:#214a3f;--light:#f6efd9;--gold:#d6a354;--rust:#9d3b24;--line:#d6bf97;--quiet:#625843;--print:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:5.25rem;background:#f8efd9}
+body{margin:0;font:16px/1.88 "Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif;color:var(--ink);background:radial-gradient(ellipse at 64% 17%,#fff9ec,#f7edd8 65%,#eee1c5);overflow-wrap:anywhere}
+h1,h2,h3,figure,p{margin:0}h1,h2,h3{font-family:var(--print);line-height:1.28}
+a{color:var(--rust);text-underline-offset:.25em}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e4a338;outline-offset:3px}
+header{position:relative;isolation:isolate;min-height:clamp(450px,42vw,630px);display:flex;align-items:center;overflow:hidden;background:#213f36;color:#fff5d6}
+header img,header:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+header:after{content:"";background:linear-gradient(90deg,rgba(14,34,28,.94) 0%,rgba(12,36,28,.72) 26%,rgba(17,41,31,.14) 53%,transparent 81%),linear-gradient(0deg,rgba(20,33,25,.36),transparent 32%);z-index:-1}
+.wrap{width:min(1160px,91%);margin-inline:auto}
+header small,.overline{color:#ffdb96;font:600 .8rem/1.8 Georgia,var(--print);letter-spacing:.27em}
+header h1{font:700 clamp(3rem,7vw,6.1rem)/1.25 var(--print);letter-spacing:.06em;margin:.2em 0;text-shadow:0 3px 10px #32271a66}
+header h2{font-size:clamp(1.4rem,2.2vw,2rem);font-weight:500;letter-spacing:.16em}
+header p{max-width:26em;color:#fff5df;margin:1.5rem 0;font-size:1.04rem}
+header a{display:inline-block;padding:.52rem 1.42rem;border:1px solid #f8d482;border-radius:.25rem;text-decoration:none;background:#a73e28;color:#fffce9;font-weight:600}
+header a:hover{background:#bc5134}
+nav{background:#153d35;border-top:3px solid #c69956;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #1b28151c}
+nav div{display:flex;gap:1.3rem;overflow:auto;white-space:nowrap;scrollbar-width:thin}
+nav a{color:#fff4d2;text-decoration:none;padding:.87rem .1rem;border-bottom:3px solid transparent;font-size:.94rem}
+nav a:first-child{color:#ffd688;padding-right:.7rem}nav a:hover,nav a.active{border-color:#ffd688;color:#ffdc90}
+section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+section>h2,.chapter h2{color:var(--moss);font-size:clamp(1.82rem,3.3vw,2.55rem);margin-bottom:1.3rem}
+.overline{color:#905230;display:block;margin-bottom:.7rem}
+section p+p,.chapter p+p{margin-top:.7rem}
+.intro{font-family:var(--print);font-size:1.17rem;line-height:1.85;max-width:52rem}
+.heroimage{margin-top:1.5rem}
+figure img{width:100%;height:auto;display:block;border:1px solid #be9960;border-radius:5px;box-shadow:0 4px 14px #76502b24}
+figcaption{font-size:.88rem;color:var(--quiet);margin:.65rem 0 0}
+.grid,.split,.people,.tasks,#list{display:grid;gap:1.45rem}
+.split{grid-template-columns:1fr 1fr;margin-top:1.7rem;align-items:start}
+.split h3{font-size:1.33rem;color:var(--rust);margin-bottom:.8rem}
+.chapter{padding:.45rem 1rem 0 0}
+ol{padding-left:1.32rem;margin:.5rem 0 1.5rem}
+li{margin:.4rem 0}li::marker{font-family:Georgia;color:var(--rust);font-weight:700}
+strong{color:var(--moss)}
+kbd,code{font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:.94em;padding:.07em .4em;border-radius:.23rem;background:#f6e5c3}
+kbd{color:#203c35;border:1px solid #d1b484;border-bottom:2px solid #b79c71;white-space:nowrap;font-weight:700}
+aside{border-left:3px solid #ad6038;padding:1rem 1.45rem;background:#f0deb8a1;border-radius:0 .4rem .4rem 0;margin-top:1.65rem}
+.people,#list{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.55rem;gap:1rem}
+.human,.letter,.card{padding:1.24rem 1.38rem;border-top:2px solid #945b37;border-bottom:1px solid var(--line);background:#fff9eb9c;border-radius:.15rem}
+.human h3,.letter h3,.card h3{color:var(--moss);font-size:1.34rem}
+.human small,.letter small{font:500 .94rem/1.5 "Microsoft YaHei UI",sans-serif;color:var(--rust);margin-left:.8em}
+.score,.kit,.tag{color:var(--quiet);font-size:.87rem}.score{margin-top:.5rem;color:var(--rust)}
+.human p,.card p,.letter p{line-height:1.75}.human .kit,.letter .kit{padding-top:.45rem;margin-top:.8rem;border-top:1px dashed var(--line)}
+.tasks{grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.4rem}.letter p{margin-top:.7rem}
+.scroll{overflow:auto}.scroll table{min-width:34rem}
+table{width:100%;margin:1.35rem 0 .7rem;border-spacing:0;border-collapse:collapse}th,td{text-align:left;padding:.65rem .9rem;vertical-align:top}td{border-bottom:1px solid var(--line)}
+th{background:var(--moss);color:var(--light);font-weight:500}
+tr:nth-child(even){background:#fff8e96b}td:first-child{color:var(--rust);font-weight:600;white-space:nowrap}
+#controls td:first-child{width:29%}
+details{margin:1.1rem 0;background:#fff9ea66;border:1px solid var(--line);padding:0 1.24rem;border-radius:.35rem}
+summary{cursor:pointer;color:var(--moss);font-size:1.04rem;font-weight:700;padding:1rem 0}
+details p:last-child{margin-bottom:1.16rem}summary:hover{color:var(--rust)}
+.search{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:1.6rem 0 .7rem}
+input,select,button{font:inherit;color:inherit;line-height:1.55;border:1px solid #af966d;border-radius:.32rem;padding:.53rem .87rem;background:#fffaef}
+.search input{min-width:9em;flex:1}button{background:var(--moss);border-color:var(--moss);color:var(--light);cursor:pointer}
+#results{font-size:.9rem;color:var(--rust)}
+.card{border-left:1px solid var(--line);border-right:1px solid var(--line);border-radius:.4rem;border-top:2px solid var(--gold)}
+.card[hidden]{display:none}.card h3{margin:.45rem 0}.card p{color:var(--quiet);font-size:.91rem}
+.tag{font-size:.85rem}.tag span{float:right;color:var(--rust)}
+.needs{display:flex;flex-wrap:wrap;gap:.2rem .4rem;margin:.85rem 0}.needs span{padding:.1em .52em;background:#f4e4c2;border-radius:3px;font-size:.91rem}.needs b,em{color:var(--rust);font-style:normal}
+footer{padding:2rem 0 3rem;color:var(--light);background:#183c32}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.7rem}
+footer a{color:#ffdf9c}
+@media(max-width:930px){.people,#list{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.split>.chapter{padding:0}.split{gap:1.1rem}header:after{background:linear-gradient(90deg,#0d291eed,#0e302166)}}
+@media(max-width:630px){.people,.tasks,#list{grid-template-columns:1fr}nav div{gap:1rem}section{padding:2.4rem 0}header p{font-size:1rem}th,td{padding:.55rem .6rem}.search input{flex-basis:100%}header{min-height:405px}.wrap{width:89%}#controls td:first-child{width:33%;white-space:normal}.scroll table{font-size:.9rem}}
+@media print{header{min-height:240px}header img,nav,.search,header a,footer{display:none}body,header,h1,header p,header h2,header small{background:white;color:#222;text-shadow:none}.human,.card,.letter,tr,figure{break-inside:avoid}.people,#list{grid-template-columns:1fr 1fr}section{padding:1.8rem 0}figure{max-width:80%}.split figure{max-width:100%}body{font-size:10pt}#list .card{display:block}th{color:#222}details{break-inside:avoid}details>*{display:block}}
+</style>
+</head>
+<body id="top">
+<header>
+<img src="screens/crossing.png" alt="邮差禾苗走过木拱桥，桥头的灯照着北岸的羊群和摊位" width="1920" height="1080">
+<div class="wrap">
+<small>FOLDLIGHT &nbsp; / &nbsp; VERSION 0.9.3</small>
+<h1>折野长灯</h1>
+<h2>河谷旅行手册</h2>
+<p>风吹散了寄往山外的信。桥北还有几扇亮着的窗。<br>先留两根木材过夜，明天再上路。</p>
+<a href="#first">从第一天开始　↓</a>
+</div>
+</header>
+<nav aria-label="手册章节"><div class="wrap">
+<a href="#top">折野长灯</a><a href="#first">开局</a><a href="#controls">操作</a><a href="#travelers">选旅人</a><a href="#seasons">过四季</a><a href="#camp">营地</a><a href="#pasture">牧场</a><a href="#quests">远山来信</a><a href="#craft">查配方</a><a href="#save">存档与设置</a>
+</div></nav>
+<main class="wrap">
+
+<section id="first"><span class="overline">01 &nbsp; 初至河湾</span><h2>今晚的火，从两根树枝开始</h2>
+<p class="intro">解压整个文件夹，双击 <code>Foldlight.exe</code>。第一次选「启程」，推荐邮差禾苗。她走得快，出门就带手灯。选金秋、物资自然、每季 6 天。想慢慢看风景就选漫游，一天调到 7 分钟。想按演示的地形走一遍，就在种子框输入 <strong>2026</strong> 后按回车。</p>
+<figure class="heroimage"><a href="screens/first.png"><img src="screens/first.png" width="1920" height="1080" alt="第一天的河湾，在禾苗左右能看到落枝和一块尖角燧石"></a><figcaption>从起点望向北岸。脚边偏左的枝条和偏右的灰色燧石就是第一把斧头。点击截图可以放大。</figcaption></figure>
+<div class="split">
+<div><h3>在天黑以前</h3>
+<ol>
+<li>点左边的落枝，再点右边的燧石。按 <kbd>C</kbd>，从「随身」里选<strong>石斧</strong>，花 2 根树枝和 1 块燧石。</li>
+<li>走近红叶树，按住 <kbd>空格</kbd> 或直接点击树干等到砍完。捡干草，留好 2 根木材和 2 份干草。</li>
+<li>打开「手作 → 营地 → 篝火」。点身边一片没有红圈的空地安放。离得太远、太近或碰到房子时，换一个位置就好。</li>
+<li>有空再采一轮。2 树枝和 2 燧石做石镐。敲开夹有金色纹路的矿脉，备齐 4 木材、3 石块和 1 金粒，就能造木工台。</li>
+</ol>
+</div>
+<div><h3>有火就有两条退路</h3>
+<p><strong>留在营地。</strong>靠近燃烧的火堆可以暖身、烘干衣服、烤肉或烧炭。火光渐暗时，点火堆添柴。雨天篝火烧得更快，准备过冬时换成石炉。</p>
+<p><strong>去驿馆。</strong>沿小径过拱桥，左边是亮窗的驿馆。等过了正午，至少留 36 点饱腹和 3 枚铜星，在附近没有野兽时就能付钱过夜。</p>
+<p>实在赶不回去，1 树枝和 2 干草就能做火把。背包里有手灯时，用松脂补充燃料。贴近亮窗或火堆，可以等天亮再动身。</p>
+</div></div>
+<aside><strong>怎么知道该往哪儿走？</strong> 右上角的建议可以点击。按 <kbd>M</kbd>，地图下方能切换地标、物产和村民。点击地图设路标，选「沿路前往」。自动赶路会找桥，遇袭或手动移动会停下。转过镜头后，以地图上的北针为准。</aside>
+</section>
+<section id="controls"><span class="overline">02 &nbsp; 手边的按键</span><h2>从走路到扎营</h2>
+<table><thead><tr><th>默认操作</th><th>用途</th></tr></thead><tbody>
+<tr><td><kbd>WASD</kbd> 或方向键</td><td>沿镜头方向移动，打断自动赶路。点击空地也能前往。</td></tr>
+<tr><td>左键 / <kbd>空格</kbd></td><td>互动、采集、靠近人物交谈。按住空格能连续采集近处材料。钓鱼时等漂下沉再点击或按空格。</td></tr>
+<tr><td><kbd>F</kbd> / 右键</td><td>按住 F 攻击附近威胁，点敌人指定目标。要狩猎温顺动物，单独右击它。已入栏的动物受到保护。</td></tr>
+<tr><td><kbd>Shift</kbd> / <kbd>R</kbd></td><td>朝移动方向短闪，避开攻击前的红圈。R 开关灯火。背包装上灯具后才能点亮。</td></tr>
+<tr><td><kbd>V</kbd> / <kbd>K</kbd></td><td>施展本领、查看旅人小传。在小传里可以选择和更换专长。</td></tr>
+<tr><td><kbd>Q</kbd> <kbd>E</kbd> / 滚轮</td><td>转动镜头、缩放视野。摊开地图后，滚轮缩放地图。</td></tr>
+<tr><td><kbd>B</kbd> 或 <kbd>I</kbd></td><td>打开行囊。拖动换位，Shift 拖动分出半叠，右键食用、穿戴或使用。最前 10 格可按数字 1 到 0 快用。</td></tr>
+<tr><td><kbd>C</kbd> / <kbd>Enter</kbd></td><td>手作。左右方向键切分类，回车确认，右击配方快速制作一批。绿点表示至少能做一份。</td></tr>
+<tr><td>放置中的 <kbd>T</kbd></td><td>旋转建筑。左键安放，按住 Shift 可连建，右键取消。只有放置成功才消耗材料。用木槌可拆除自建物。</td></tr>
+<tr><td><kbd>M</kbd> 或 <kbd>Tab</kbd></td><td>在野外展开地图。菜单里的 Tab 切换焦点，回车选择。</td></tr>
+<tr><td><kbd>J</kbd> / <kbd>F1</kbd></td><td>查看旅途记录、长灯来信、物品图鉴、投递簿和远山来信。F1 直达生存指南。</td></tr>
+<tr><td><kbd>H</kbd> / <kbd>F11</kbd></td><td>隐藏或恢复界面、切换全屏。隐藏界面时世界依然运转。</td></tr>
+<tr><td><kbd>Esc</kbd> / <kbd>F5</kbd></td><td>先取消当前操作，再暂停。F5 保存当前旅途。行囊、手作、地图、手记和暂停页面都会暂停生存计时。</td></tr>
+</tbody></table>
+</section>
+<section id="travelers"><span class="overline">03 &nbsp; 同行的人</span><h2>十二个出发的理由</h2>
+<p class="intro">想去雪岭就带上小雪，想靠种田养活一家就选茉莉。每个人都有天赋、体力、饱腹和心神上限，以及不同的随身物品。除此之外，出发时每人还会得到一份面包和三枚铜星。</p>
+<p>按 <kbd>V</kbd> 施展本领，按 <kbd>K</kbd> 或点左上角头像查看旅人小传。每张卡片底部可以展开本领和专长。</p>
+<figure><a href="screens/skills.png"><img loading="lazy" src="screens/skills.png" alt="禾苗在顺风捎信与引萤两门专长之间选择" width="1920" height="1080"></a><figcaption>采集、手作、安放篝火各得一枚印记。本次旅途集齐 3 枚可选择一门专长，靠近火堆或驿馆可更换。集齐 8 枚，本领的使用间隔从下次起缩短四分之一。集齐 15 枚，两门专长同时生效。独立远行中重新计算印记。</figcaption></figure>
+<div class="people"><article class="human">
+    <h3>禾苗<small>远行邮差</small></h3>
+    <p class="score">体力 120 <span>·</span> 饱腹 145 <span>·</span> 心神 150</p>
+    <p>行走快 15%，地图探索范围更大，随身带一盏手灯。</p>
+    <p class="kit">随身带着 手灯 ×1  红莓 ×3</p>
+    <details><summary>纸鸢乘风 · 52 秒</summary><p>放飞纸鸢，照亮地图上 28 米内的迷雾，奔跑速度提高 36%，持续 9 秒。</p>
+      <p><strong>顺风捎信</strong>　奔跑时间延长到 16 秒。</p>
+      <p><strong>引萤</strong>　萤火伴行 48 秒，照亮身边。</p></details></article>
+<article class="human">
+    <h3>榛叔<small>伐木人</small></h3>
+    <p class="score">体力 165 <span>·</span> 饱腹 155 <span>·</span> 心神 95</p>
+    <p>砍伐快一倍，每棵树多得一根木材。食量大 20%。</p>
+    <p class="kit">随身带着 石斧 ×1  木材 ×3</p>
+    <details><summary>回旋斧 · 65 秒</summary><p>携带斧头，伐倒 5 米内最近的 3 棵树。每棵仅磨损一次。</p>
+      <p><strong>连山</strong>　一次最多伐倒 5 棵树。</p>
+      <p><strong>取脂</strong>　每棵树多收 1 份松脂。</p></details></article>
+<article class="human">
+    <h3>茉莉<small>花圃师</small></h3>
+    <p class="score">体力 105 <span>·</span> 饱腹 140 <span>·</span> 心神 160</p>
+    <p>种植用时缩短约 40%，每次收成额外获得两份蔬菜。采花必得种子。</p>
+    <p class="kit">随身带着 菜籽 ×6  药草 ×3  园艺锹 ×1</p>
+    <details><summary>春风过畦 · 71 秒</summary><p>使 7 米内的田圃、温室和采过的野菜、果树与花草提前半天成熟。</p>
+      <p><strong>长夏雨</strong>　催熟时间提高到整整一天。</p>
+      <p><strong>留种</strong>　每次另收 3 份菜籽。</p></details></article>
+<article class="human">
+    <h3>石榴<small>探矿员</small></h3>
+    <p class="score">体力 150 <span>·</span> 饱腹 150 <span>·</span> 心神 110</p>
+    <p>采矿快一倍，额外获得矿物。地下心神流失减半。</p>
+    <p class="kit">随身带着 石镐 ×1  火把 ×1  石块 ×2</p>
+    <details><summary>山中回音 · 68 秒</summary><p>携带矿镐，开采 6 米内最近的两处矿石或冰脉。每处仅磨损一次。</p>
+      <p><strong>开山</strong>　一次最多开采 4 处。</p>
+      <p><strong>拾珍</strong>　额外获得 1 粒金，在地下改为 1 枚星晶。</p></details></article>
+<article class="human">
+    <h3>米洛<small>巡游厨师</small></h3>
+    <p class="score">体力 130 <span>·</span> 饱腹 190 <span>·</span> 心神 130</p>
+    <p>进食额外恢复 35% 饱腹和 5 点体力。背包食物变质更慢。</p>
+    <p class="kit">随身带着 河谷炖肉 ×1  胡萝卜 ×2  香料 ×1</p>
+    <details><summary>旅行小灶 · 65 秒</summary><p>按行囊顺序取一份生肉、鲜鱼、鸡蛋或红菇，随手烤出两份熟食。</p>
+      <p><strong>野餐篮</strong>　可再做出一份，共得三份熟食。</p>
+      <p><strong>慢火</strong>　这一次做出的熟食，保鲜期翻倍。</p></details></article>
+<article class="human">
+    <h3>红绒<small>林地猎手</small></h3>
+    <p class="score">体力 135 <span>·</span> 饱腹 135 <span>·</span> 心神 115</p>
+    <p>攻击额外造成 30% 伤害，布下的捕兽夹更快捕获猎物。</p>
+    <p class="kit">随身带着 短弓 ×1  木箭 ×12  捕兽夹包 ×1</p>
+    <details><summary>燕尾三连 · 36 秒</summary><p>向 8 米内的敌人射出 3 枝飞羽，每枝造成 18 点伤害。不消耗箭。</p>
+      <p><strong>连珠</strong>　多射出 2 枝飞羽。</p>
+      <p><strong>缚影</strong>　命中后让敌人减速 5 秒。</p></details></article>
+<article class="human">
+    <h3>苏婆<small>草药医生</small></h3>
+    <p class="score">体力 95 <span>·</span> 饱腹 135 <span>·</span> 心神 200</p>
+    <p>治疗用品的体力恢复翻倍，采药时额外获得一份药草。</p>
+    <p class="kit">随身带着 草药膏 ×3  药草 ×3  安神露 ×1</p>
+    <details><summary>一叶回春 · 48 秒</summary><p>消耗一份药草，恢复 35 体力和 20 心神。</p>
+      <p><strong>厚敷</strong>　额外恢复 25 体力。</p>
+      <p><strong>暖脉</strong>　除去潮湿，体温回到 19 度。</p></details></article>
+<article class="human">
+    <h3>泊舟<small>摆渡人</small></h3>
+    <p class="score">体力 140 <span>·</span> 饱腹 155 <span>·</span> 心神 125</p>
+    <p>垂钓更快，一次收获两尾鱼。衣服淋湿的速度减半。</p>
+    <p class="kit">随身带着 钓竿 ×1  鲜鱼 ×2  干草 ×3</p>
+    <details><summary>撒网 · 61 秒</summary><p>在 6 米内有鱼群的水边撒网，一次捕获 2 条鲜鱼，无需钓竿。</p>
+      <p><strong>满载</strong>　一次捕获 4 条鲜鱼。</p>
+      <p><strong>河底旧物</strong>　网起一枚齿轮。</p></details></article>
+<article class="human">
+    <h3>小雪<small>雪线向导</small></h3>
+    <p class="score">体力 140 <span>·</span> 饱腹 155 <span>·</span> 心神 135</p>
+    <p>能抵御 18 度严寒。炎热时体温上升更快。</p>
+    <p class="kit">随身带着 羊绒大衣 ×1  肉干 ×2</p>
+    <details><summary>霜花结界 · 58 秒</summary><p>驱走寒意，保暖 60 秒。6 米内的敌人减速 6 秒。</p>
+      <p><strong>冰凌</strong>　每个受影响的敌人受到 24 点伤害。</p>
+      <p><strong>围炉</strong>　保暖延长到 110 秒，立即烘干衣物。</p></details></article>
+<article class="human">
+    <h3>沙祈<small>沙海商人</small></h3>
+    <p class="score">体力 125 <span>·</span> 饱腹 145 <span>·</span> 心神 145</p>
+    <p>能抵御 18 度暑热。买入打八折，卖出多得一枚铜星。</p>
+    <p class="kit">随身带着 铜星 ×10  仙果 ×3</p>
+    <details><summary>掌心绿洲 · 72 秒</summary><p>消暑 65 秒，并收集一壶清水。</p>
+      <p><strong>冰井</strong>　多取 2 块冰和一壶清水。</p>
+      <p><strong>海市</strong>　用沙尘掩护自己，免受战斗伤害 7 秒。</p></details></article>
+<article class="human">
+    <h3>柚子<small>钟表匠</small></h3>
+    <p class="score">体力 115 <span>·</span> 饱腹 135 <span>·</span> 心神 165</p>
+    <p>工具和武器有 35% 概率免损。基础工作台配方可随身制作。</p>
+    <p class="kit">随身带着 齿轮 ×2  木槌 ×1  金粒 ×1</p>
+    <details><summary>上发条 · 90 秒</summary><p>修复已装备且磨损比例最高的一件器具，恢复其最大耐久的 40%。</p>
+      <p><strong>巧手联动</strong>　修复全部已装备的器具。</p>
+      <p><strong>精磨</strong>　修复比例提高到 75%。</p></details></article>
+<article class="human">
+    <h3>星砚<small>观星者</small></h3>
+    <p class="score">体力 90 <span>·</span> 饱腹 120 <span>·</span> 心神 225</p>
+    <p>月下能看清道路，黑暗伤害延后，法杖更强。生命较低。</p>
+    <p class="kit">随身带着 月华杖 ×1  星晶 ×2</p>
+    <details><summary>星落 · 66 秒</summary><p>借来 55 秒星光，恢复 18 心神，震击 5 米内的敌人，造成 18 点伤害。</p>
+      <p><strong>银河</strong>　星光延长到 105 秒，改为恢复 32 心神。</p>
+      <p><strong>陨星</strong>　震击半径扩至 8 米，伤害提高到 42 点。</p></details></article></div>
+</section>
+<section id="seasons"><span class="overline">04 &nbsp; 过一个完整的年</span><h2>看天色，也看体温</h2>
+<div class="split">
+<figure><a href="screens/snow.png"><img loading="lazy" src="screens/snow.png" width="1920" height="1080" alt="深蓝雪夜，旅人提灯经过雪岭村的红瓦木屋"></a><figcaption>冬天昼短。身上要保暖，手灯和火把负责照路。</figcaption></figure>
+<figure><a href="screens/desert.png"><img loading="lazy" src="screens/desert.png" width="1920" height="1080" alt="流金沙原上的棕榈、商摊和沙丘"></a><figcaption>南边的沙原常年偏热。尽量在早晚赶路。</figcaption></figure>
+</div>
+<div class="split"><div><h3>金秋采集，深冬守火</h3>
+<p>趁天气温和，多存干草、木材和肉干。剪羊毛、打猎取皮、在织机做细布。去雪岭前穿上羊绒大衣，用热食暖身。天气、衣服湿度和地点都会影响体温。</p>
+<p>体温低于 0°C 或高于 40°C 会持续受伤。饱腹耗尽也会掉体力。火堆旁休息、熟食、赏花和住宿有助于恢复心神。</p></div>
+<div><h3>芳春防雷，炎夏降温</h3>
+<p>细雨有利田圃，雷雨会带来落雷。穿蓑衣，把避雷针放到重要设施附近。它能保护周围 12 米并积攒星晶。遇到火情，靠近设施选灭火。</p>
+<p>炎夏食物坏得快，把鲜货送进冰窖，肉和鱼放上晾架。酷热时戴阔檐凉帽，休息时找凉篷。身边有冰块更好。</p></div></div>
+<aside><strong>夜里要紧的是光。</strong> 失去光照会先消耗心神，之后受到黑暗伤害。低心神还会招来墨影。点灯后记得查看左上角的灯具余量。洞窟里整天都得带光。</aside>
+</section>
+
+<section id="camp"><span class="overline">05 &nbsp; 一处能回来的地方</span><h2>在河边安家</h2>
+<p class="intro">可安放的手作设施有 35 种。先围着火堆放木工台、木箱和田圃，留出能走进去的空隙。石炉、帐篷或小屋能让这处营地陪你过很多个冬天。</p>
+<figure class="heroimage"><a href="screens/farm.png"><img loading="lazy" src="screens/farm.png" width="1920" height="1080" alt="一座建成的农庄，木屋、风车、田圃和多种加工设施沿小路分布"></a><figcaption>实机中的示范农庄。这里的建筑已预先布置，开新世界时要自行采集和建造。</figcaption></figure>
+<details><summary>田边东西太多，怎样只拿需要的？</summary>
+<p>站到散落物品旁边，按行囊键，点「脚边物品」。左键取一叠，右键只取一份，滚轮翻页。选择「全部拾取」时会优先收起最近的物品，装不下的留在原地。再点左页的行囊格，就能回到物品详情。</p>
+<div class="split"><figure><a href="screens/ground.png"><img loading="lazy" src="screens/ground.png" width="1440" height="810" alt="打开行囊的脚边物品页，右侧可翻页选择要收走的材料"></a><figcaption>清晨或重新读取进度时，靠得近的同类普通材料会合堆。易腐食物和有耐久的装备分开放。</figcaption></figure>
+<figure><a href="screens/sorting.png"><img loading="lazy" src="screens/sorting.png" width="1440" height="810" alt="木箱中的存入同类按钮，把行囊中已有对应格的材料放进箱子"></a><figcaption>木箱和冰窖里先放一种物品，再按「存入同类」。工具、装备和灯芯留在行囊，箱满后不再转移。</figcaption></figure></div></details>
+<div class="split"><div><h3>食物从哪儿来</h3><p>田圃能种胡萝卜、玉米和南瓜。雨水、浇灌和腐肥都能加快生长，玻璃温室能减轻冬季种植的压力。稻草人护着六米内的田地，收成多两份。</p><p>身上有钓竿时，点击水中的鱼群，看到浮漂下沉再收线。捕兽夹会自己等待猎物。木蜂箱放在野花和花树旁，酿蜜更快。</p></div>
+<div><h3>把营地守住</h3><p>听见狼嚎就收好工具，把武器和护甲换上。围墙能争取时间，栅栏门要记得关。给牧犬喂鱼或肉，它还会跟你下洞窟。</p><p>木箱用于收纳，冰窖能放慢食物变质。放入容器时左键移一叠，右键只移一个。想迁营，先腾空容器，用木槌拆除后能收回部分原料。</p></div></div>
+<details><summary>一锅四味　·　打开查看 16 道自由烹饪的试做组合</summary>
+<p>点击炖锅，选「自由烹饪」，放足四份食材。同一锅能满足好几种配方时，优先出现的组合会先被识别。表内都用游戏中的判定试过，可直接照着做。属性为单份基础效果。</p>
+<div class="scroll"><table><thead><tr><th>料理</th><th>四份食材</th><th>饱腹</th><th>体力</th><th>心神</th></tr></thead><tbody><tr><td>山莓冰糕</td><td>冰块 ×1  红莓 ×1  牛乳 ×1  香料 ×1</td><td>58</td><td>17</td><td>49</td></tr>
+<tr><td>红苹果派</td><td>谷粉 ×1  苹果 ×1  蜂蜜 ×1  香料 ×1</td><td>86</td><td>24</td><td>40</td></tr>
+<tr><td>蜂糖松饼</td><td>谷粉 ×1  鸡蛋 ×1  蜂蜜 ×1  香料 ×1</td><td>95</td><td>32</td><td>30</td></tr>
+<tr><td>奶油玉米羹</td><td>牛乳 ×1  玉米 ×1  香料 ×2</td><td>73</td><td>27</td><td>24</td></tr>
+<tr><td>南瓜浓汤</td><td>小南瓜 ×1  牛乳 ×1  香料 ×2</td><td>68</td><td>43</td><td>21</td></tr>
+<tr><td>香草烤肉</td><td>生肉 ×2  药草 ×1  香料 ×1</td><td>106</td><td>42</td><td>15</td></tr>
+<tr><td>榛菇粥</td><td>榛果 ×1  红菇 ×1  香料 ×2</td><td>64</td><td>25</td><td>27</td></tr>
+<tr><td>雪岭鱼汤</td><td>鲜鱼 ×1  胡萝卜 ×1  香料 ×2</td><td>68</td><td>38</td><td>15</td></tr>
+<tr><td>河谷炖肉</td><td>生肉 ×1  胡萝卜 ×1  红菇 ×1  香料 ×1</td><td>84</td><td>32</td><td>16</td></tr>
+<tr><td>蜂蜜糕</td><td>蜂蜜 ×1  鸡蛋 ×1  红莓 ×1  香料 ×1</td><td>60</td><td>22</td><td>34</td></tr>
+<tr><td>莓子酱</td><td>红莓 ×2  蜂蜜 ×1  香料 ×1</td><td>49</td><td>6</td><td>24</td></tr>
+<tr><td>野蔬盘</td><td>胡萝卜 ×1  药草 ×1  香料 ×2</td><td>40</td><td>14</td><td>15</td></tr>
+<tr><td>烤鱼</td><td>鲜鱼 ×2  香料 ×2</td><td>32</td><td>11</td><td>5</td></tr>
+<tr><td>煎蛋</td><td>鸡蛋 ×2  香料 ×2</td><td>21</td><td>5</td><td>3</td></tr>
+<tr><td>香烤肉</td><td>生肉 ×2  香料 ×2</td><td>35</td><td>9</td><td>5</td></tr>
+<tr><td>炙菇串</td><td>红菇 ×2  香料 ×2</td><td>19</td><td>2</td><td>12</td></tr></tbody></table></div></details>
+</section>
+<section id="pasture">
+<div class="split"><div class="chapter"><span class="overline">06 &nbsp; 沿溪放牧</span><h2>牧铃响过拱桥</h2>
+<p>在木工台旁做一座<strong>红顶牧棚</strong>和一只<strong>牧铃</strong>。再用 2 份干草和 1 份菜籽做 4 份草料。把铃拿在手上，点击绵羊、花奶牛、鸡或野鸭，花一份草料让它跟随。一次带一只。回家路上尽量别抄近道穿折页门，也别把它领进洞口。</p>
+<p>到棚前等它跟上，点牧棚选入栏。打开牧场簿可以喂养、梳毛、收取出产、查看名字和成长。每座棚住六只，存 12 份草料。六米内加长食槽后可存 36 份。</p>
+</div>
+<figure><a href="screens/ranch.png"><img loading="lazy" src="screens/ranch.png" alt="牧场簿中有成年的绵羊、花奶牛和两只幼崽，右页显示存草与篮内收获" width="1920" height="1080"></a><figcaption>牧场簿会显示剩余的喂养天数。梳毛前记得带一把木梳。</figcaption></figure></div>
+<aside><strong>第一窝幼崽。</strong> 每天清晨每只吃一份，草料不够全棚吃时会停产。两只同种成畜连续喂饱两天，有空位就能繁育，冬天暂歇。幼崽吃饱两天后长大。梳理毛发会使次晨的成畜出产加倍，有成年羊时还会多一团毛线。毛线用织机织成细布，牛乳在搅乳桶旁做黄油，在熟成架旁做干酪。</aside>
+</section>
+<section id="quests"><span class="overline">07 &nbsp; 信要送到手里</span><h2>长灯塔、邮路与远山来信</h2>
+<p class="intro">过了拱桥，往北岸偏东走，看得到一座塔。你能在谷里过一辈子，也可以沿着山路找回四枚灯芯。点亮长灯塔之后，原来的营地仍在。</p>
+<div class="split"><figure><a href="screens/cave.png"><img loading="lazy" src="screens/cave.png" alt="洞窟里有蓝紫色晶簇和暗色石壁" width="1920" height="1080"></a><figcaption>洞口在起点西南。带灯、松脂和治疗用品，再考虑深入东北。</figcaption></figure>
+<figure><a href="screens/duel.png"><img loading="lazy" src="screens/duel.png" alt="雾杉林深处，旅人正在与冠角鹿对战" width="1920" height="1080"></a><figcaption>看到攻击预警，先横移离开蓄势圈，再找机会反击。弓要带箭。</figcaption></figure></div>
+<details><summary>四位守护者的地点、应季时间与提前供礼</summary>
+<p>对应季节第一次到来后，神龛会一直开放。想提前挑战才需要表里的供礼。世界设置若选了自由挑战，就可随时唤醒。</p>
+<div class="split">
+<figure><a href="screens/directions.png"><img loading="lazy" src="screens/directions.png" width="1920" height="1080" alt="手记中的四座神龛和各自的标记按钮"></a><figcaption>按 J 翻到「长灯来信」。选「标记神龛」，或在守护者苏醒后标记它当时的位置。</figcaption></figure>
+<figure><a href="screens/trailmap.png"><img loading="lazy" src="screens/trailmap.png" width="1920" height="1080" alt="洞窟地图上旅人与夜羽神龛之间的引导线"></a><figcaption>选「沿路前往」开始走。受到攻击时会停下，随时可以按方向键或 Esc 接管。</figcaption></figure>
+</div>
+<p>地表和地下各有一枚路标。去另一个区域先标记洞口，穿过洞口后再标记神龛。取回夜羽灯芯后，点右上角的提示即可标出返回地表的梯子。标记会覆盖所在区域的旧路标。</p>
+<div class="scroll"><table><thead><tr><th>开放季节</th><th>灯芯</th><th>守护者</th><th>方向</th><th>提前开启</th></tr></thead><tbody><tr><td>金秋</td><td>枫心</td><td>冠角鹿</td><td>西北 · 雾杉林</td><td>莓子酱 ×1  蜂蜜 ×2</td></tr>
+<tr><td>深冬</td><td>霜花</td><td>霜脊熊</td><td>北边 · 霜铃雪岭</td><td>肉干 ×2  羊毛 ×4</td></tr>
+<tr><td>芳春</td><td>夜羽</td><td>噬夜墨羽</td><td>地下 · 墨晶洞窟东北</td><td>星晶 ×6  细布 ×2</td></tr>
+<tr><td>炎夏</td><td>日珀</td><td>金甲蝎</td><td>南边 · 流金沙原</td><td>仙果 ×5  冰块 ×3</td></tr></tbody></table></div>
+<p>带齐四枚灯芯回到北岸，点长灯塔。还想继续挑战，带三枚星晶去长灯塔或地面星盘，唤醒踏云赤龙。它的火环和落雷存在时间差，每天只能战胜它一次。</p>
+</details>
+<div class="split"><div><h3>谷中的十二封信</h3>
+<p>驿馆、商摊或自建信筒都可领取书信。信件不占行囊，一次带一封。按 <kbd>J</kbd> 切到「投递簿」，跟路标找到收件人，交谈时递信。不同居民喜欢不同的礼物，每位居民每天可以收一件。</p>
+<p>山谷里有 20 枚旅途印记等你收集。送完十二封信后，在地面白天行走会更快。委托与投信分开计算，不需要等到点亮长灯才开始。</p>
+</div><figure><a href="screens/letters.png"><img loading="lazy" src="screens/letters.png" width="1920" height="1080" alt="远山来信手记页，可以挑选独立的限时旅程"></a><figcaption>靠近长灯塔就能从「远山来信」选一封启程。</figcaption></figure></div>
+<details><summary>五次独立远行　·　目标、限时和首次回礼</summary>
+<p>出发后，留在谷中的时间、营地与背包一起暂停。远行另有起始物资，途中可保存。未能完成也能回到原来的山谷。首次成功会有回礼，重玩记录最好时间。</p>
+<div class="tasks"><article class="letter"><h3>雾林三盏火 <small>5:00</small></h3>
+    <p>每处路炉需要木材 ×2、干草 ×1。沿路采集，点击路炉就能添柴。地图上有三处位置。</p><div class="kit">初次回礼 &nbsp; 铜刃斧 ×1  松脂 ×4</div></article>
+<article class="letter"><h3>雪线上的铃声 <small>5:30</small></h3>
+    <p>找到三只小羊，左键靠近让它跟随。可一次领回多只。沿自己的脚印走回铺着干草的小屋，靠近小屋等它们入栏。</p><div class="kit">初次回礼 &nbsp; 羊绒大衣 ×1  羊毛 ×8</div></article>
+<article class="letter"><h3>春雨家宴 <small>6:00</small></h3>
+    <p>播种玉米与南瓜，浇水催熟。点炖锅自由烹饪，再把三样菜送到餐摊。每道菜都需要四份食材。</p><div class="kit">初次回礼 &nbsp; 红苹果派 ×2  牛乳 ×3  菜籽 ×6</div></article>
+<article class="letter"><h3>最后一更 <small>2:27</small></h3>
+    <p>守住塔灯，击退四波来袭。靠近敌人可引走它们。点击塔灯可以用两根木材修理。留意预警方向和塔灯耐久。</p><div class="kit">初次回礼 &nbsp; 鳞甲 ×1  星晶 ×4  归心符 ×1</div></article>
+<article class="letter"><h3>潮汐邮路 <small>8:00</small></h3>
+    <p>西边落帆坞交 4 木材和 1 草绳，北边白贝渔舍交 2 鲜鱼，东边珊瑚湾击退墨潮王。各取一封回信，回到出发的灯塔交信。</p><div class="kit">初次回礼 &nbsp; 精工镐 ×1  齿轮 ×3  雪岭鱼汤 ×2</div></article></div><p>「春雨家宴」需要奶油玉米羹、南瓜浓汤和莓子酱。按手记的食材提示下锅，注意每锅都要放够四份。</p>
+<h3>潮汐邮路　·　从灯塔出航</h3>
+<figure><a href="screens/sailing.png"><img loading="lazy" src="screens/sailing.png" alt="禾苗乘纸船驶向西边的落帆坞" width="1920" height="1080"></a><figcaption>走进海水时纸船会自动展开，靠岸就能步行。顺风更快。按 M 查看三个停靠点，留意沿途的漂流箱和鱼群。</figcaption></figure>
+<ol><li>先去西边的落帆坞，用四份木材和一根草绳修好船坞。多留一些木材，每份可以修复 42 点船身耐久。</li><li>看到鱼群就停下抛竿，准备两条鲜鱼交给北面的白贝渔舍。风浪打断收线时，驶离危险区再试。选泊舟可以靠近鱼群按 V 撒网。</li><li>往东南驶向珊瑚湾。先去救生圈西北的海面击退墨潮王，再到救生圈取信。三件事都完成后，回到出发的灯塔。</li></ol>
+<figure><a href="screens/kraken.png"><img loading="lazy" src="screens/kraken.png" alt="墨潮王在珊瑚湾迎击纸船" width="1920" height="1080"></a><figcaption>浪头会在预警位置落下，及时划出危险区。先避浪，再趁空隙攻击。</figcaption></figure></details>
+</section>
+
+<section id="craft"><span class="overline">08 &nbsp; 工具与原料</span><h2>手作索引</h2>
+<div class="split"><div>
+<p class="intro">共 91 张配方。按成品、材料或设施搜索。输入「细布」可以找到织法，也能知道哪些东西需要它。</p>
+<p>在游戏中点「追踪配方」，右上角会出现一张实时材料清单。点卡片回到配方，右击取消追踪。需要中间材料时，点材料图标切换，之后点「返回追踪」。</p>
+<p>能叠放的物品可以批量制作，最多一次十批。游戏会先确认原料、设施和背包都够用。下面列出每一批的用量。</p>
+</div><figure><a href="screens/orders.png"><img loading="lazy" src="screens/orders.png" alt="制作木箭时设置五批，成品数量和两种原料同时更新" width="1440" height="810"></a><figcaption>点「可做最多」，可按现有物资和空间填写批次。</figcaption></figure></div>
+<div class="search" role="search">
+<input id="query" type="search" aria-label="按材料、名称或设施查找" placeholder="查名称、材料或设施，例如 木材、牧铃、锻造炉">
+<select id="group" aria-label="配方分类"><option value="">全部分类</option><option>随身</option><option>营地</option><option>精工</option><option>衣装</option><option>食物</option><option>灵术</option><option>家园</option><option>牧场</option></select>
+<button id="reset" type="button">清空筛选</button>
+</div>
+<div id="results" role="status" aria-live="polite">全部 91 张配方</div>
+<div id="list"><article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>石斧<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="1">×1</b></span></div><p>自动用于砍树。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>石镐<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="2">×2</b></span></div><p>自动用于开采岩石和矿脉。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>火把<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="1">×1</b></span><span>干草 <b data-amount="2">×2</b></span></div><p>随身光源。按 R 切换，燃尽后消失。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>草绳<em></em></h3>
+      <div class="needs"><span>干草 <b data-amount="3">×3</b></span></div><p>用干草搓成的粗绳。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>猎矛<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="1">×1</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>趁敌人扑来前刺出。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>园艺锹<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>清除树桩，挖出埋藏的旧物。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>木槌<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>石块 <b data-amount="2">×2</b></span></div><p>在营地管理页拆除自建物。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>钓竿<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="1">×1</b></span><span>干草 <b data-amount="2">×2</b></span></div><p>点河里的鱼群。浮漂沉下时收线。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>草药膏<em></em></h3>
+      <div class="needs"><span>药草 <b data-amount="2">×2</b></span><span>干草 <b data-amount="1">×1</b></span></div><p>敷在伤口上，恢复 30 体力。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>木箭<em> ×6</em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="1">×1</b></span></div><p>弓每次射击消耗一支。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>篝火<em></em></h3>
+      <div class="needs"><span>干草 <b data-amount="2">×2</b></span><span>木材 <b data-amount="2">×2</b></span></div><p>点灯取暖、烤制食物。雨中烧得更快。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>石炉<em></em></h3>
+      <div class="needs"><span>石块 <b data-amount="8">×8</b></span><span>木材 <b data-amount="2">×2</b></span></div><p>燃料更耐用，照亮更大范围。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>木工台<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="4">×4</b></span><span>石块 <b data-amount="3">×3</b></span><span>金粒 <b data-amount="1">×1</b></span></div><p>在附近手作，解锁基础加工与装备。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>木箱<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>存放最多 16 叠物品。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>田圃<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="3">×3</b></span><span>干草 <b data-amount="3">×3</b></span><span>石块 <b data-amount="1">×1</b></span></div><p>播下菜籽，施肥后收获蔬菜。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>捕兽夹<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="3">×3</b></span><span>干草 <b data-amount="4">×4</b></span></div><p>放置后等待小动物上钩。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>帆布帐篷<em></em></h3>
+      <div class="needs"><span>草绳 <b data-amount="3">×3</b></span><span>树枝 <b data-amount="4">×4</b></span><span>蛛丝 <b data-amount="2">×2</b></span></div><p>睡至清晨，恢复体力与心神。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>炖锅<em></em></h3>
+      <div class="needs"><span>石块 <b data-amount="4">×4</b></span><span>木炭 <b data-amount="3">×3</b></span><span>树枝 <b data-amount="4">×4</b></span></div><p>用不同食材烹调家乡菜。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>晾肉架<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="3">×3</b></span><span>草绳 <b data-amount="2">×2</b></span></div><p>将肉或鱼晾成耐放的干粮。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>织机<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="2">×2</b></span><span>羊毛 <b data-amount="1">×1</b></span></div><p>纺织细布、制作衣物。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>锻造炉<em></em></h3>
+      <div class="needs"><span>石砖 <b data-amount="2">×2</b></span><span>木炭 <b data-amount="4">×4</b></span><span>金粒 <b data-amount="2">×2</b></span></div><p>用木炭与金属打造更好的工具。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>冰窖<em></em></h3>
+      <div class="needs"><span>齿轮 <b data-amount="1">×1</b></span><span>冰块 <b data-amount="4">×4</b></span><span>木板 <b data-amount="2">×2</b></span></div><p>用寒冰把变质速度降至四分之一。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>路灯<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="2">×2</b></span><span>金粒 <b data-amount="1">×1</b></span><span>星晶 <b data-amount="1">×1</b></span></div><p>一盏不灭的暖灯，指引归家。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>木栅栏<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="1">×1</b></span></div><p>拦住敌人，可用木材修复。</p></article>
+<article class="card" data-group="营地">
+      <div class="tag">营地 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>地刺<em></em></h3>
+      <div class="needs"><span>燧石 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="3">×3</b></span></div><p>扎伤经过的敌人，最多触发十二次。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>木板<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="3">×3</b></span></div><p>打磨过的松木板。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>石砖<em></em></h3>
+      <div class="needs"><span>石块 <b data-amount="3">×3</b></span></div><p>耐火，适合搭炉子。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>木炭<em> ×2</em></h3>
+      <div class="needs"><span>木材 <b data-amount="1">×1</b></span></div><p>用营火烧制木材。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 织机<span>可批量</span></div>
+      <h3>细布<em> ×2</em></h3>
+      <div class="needs"><span>羊毛 <b data-amount="2">×2</b></span></div><p>织机织出的衣料。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>手灯<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="1">×1</b></span><span>松脂 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="3">×3</b></span></div><p>按 R 开关。耗尽后用松脂续燃。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>短弓<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="3">×3</b></span><span>草绳 <b data-amount="1">×1</b></span><span>蛛丝 <b data-amount="1">×1</b></span></div><p>远程射击消耗木箭。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>剪刀<em></em></h3>
+      <div class="needs"><span>燧石 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="2">×2</b></span></div><p>靠近长毛的绵羊就可剪取羊毛。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 锻造炉<span>可批量</span></div>
+      <h3>齿轮<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="2">×2</b></span><span>石块 <b data-amount="2">×2</b></span><span>木炭 <b data-amount="2">×2</b></span></div><p>精巧的传动零件。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 锻造炉<span>单件</span></div>
+      <h3>淬火剑<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="3">×3</b></span><span>木炭 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="2">×2</b></span></div><p>锋利而迅捷的近战武器。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 锻造炉<span>单件</span></div>
+      <h3>铜刃斧<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="2">×2</b></span><span>燧石 <b data-amount="1">×1</b></span></div><p>两倍砍伐效率。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 锻造炉<span>单件</span></div>
+      <h3>精工镐<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="3">×3</b></span><span>石块 <b data-amount="1">×1</b></span></div><p>两倍开矿效率。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>旅行背包<em></em></h3>
+      <div class="needs"><span>草绳 <b data-amount="2">×2</b></span><span>干草 <b data-amount="4">×4</b></span><span>树枝 <b data-amount="3">×3</b></span></div><p>多装八格物品。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>木甲<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="5">×5</b></span><span>草绳 <b data-amount="2">×2</b></span></div><p>抵消一半所受的战斗伤害。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 徒手<span>单件</span></div>
+      <h3>阔檐凉帽<em></em></h3>
+      <div class="needs"><span>干草 <b data-amount="6">×6</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>抵挡沙原和夏日的酷暑。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 织机<span>单件</span></div>
+      <h3>羊绒大衣<em></em></h3>
+      <div class="needs"><span>兽皮 <b data-amount="2">×2</b></span><span>羊毛 <b data-amount="2">×2</b></span><span>细布 <b data-amount="1">×1</b></span></div><p>防寒，稍微抵挡攻击。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 织机<span>单件</span></div>
+      <h3>蓑衣<em></em></h3>
+      <div class="needs"><span>蛛丝 <b data-amount="2">×2</b></span><span>细布 <b data-amount="2">×2</b></span><span>干草 <b data-amount="3">×3</b></span></div><p>防止大部分雨水浸湿衣衫。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 锻造炉<span>单件</span></div>
+      <h3>鳞甲<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="4">×4</b></span><span>齿轮 <b data-amount="2">×2</b></span><span>兽皮 <b data-amount="2">×2</b></span></div><p>吸收七成战斗伤害。</p></article>
+<article class="card" data-group="衣装">
+      <div class="tag">衣装 &nbsp; / &nbsp; 织机<span>单件</span></div>
+      <h3>风行靴<em></em></h3>
+      <div class="needs"><span>兽皮 <b data-amount="2">×2</b></span><span>青羽 <b data-amount="3">×3</b></span><span>细布 <b data-amount="1">×1</b></span></div><p>行走快 25%，采仙人掌时不受刺伤。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>香烤肉<em></em></h3>
+      <div class="needs"><span>生肉 <b data-amount="1">×1</b></span></div><p>能恢复少许体力。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>烤鱼<em></em></h3>
+      <div class="needs"><span>鲜鱼 <b data-amount="1">×1</b></span></div><p>鱼皮焦脆，添一点柠檬。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>炙菇串<em></em></h3>
+      <div class="needs"><span>红菇 <b data-amount="1">×1</b></span></div><p>火候正好，令人安心。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>煎蛋<em></em></h3>
+      <div class="needs"><span>鸡蛋 <b data-amount="1">×1</b></span></div><p>撒上了切碎的野草。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>河谷炖肉<em></em></h3>
+      <div class="needs"><span>生肉 <b data-amount="2">×2</b></span><span>胡萝卜 <b data-amount="1">×1</b></span><span>红菇 <b data-amount="1">×1</b></span></div><p>热腾腾的大餐，让身体回暖。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>莓子酱<em> ×2</em></h3>
+      <div class="needs"><span>红莓 <b data-amount="4">×4</b></span><span>蜂蜜 <b data-amount="1">×1</b></span></div><p>甜味会留到冬天。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>蜂蜜糕<em></em></h3>
+      <div class="needs"><span>蜂蜜 <b data-amount="2">×2</b></span><span>鸡蛋 <b data-amount="1">×1</b></span><span>红莓 <b data-amount="2">×2</b></span></div><p>一朵带着甜香的云。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>野蔬盘<em></em></h3>
+      <div class="needs"><span>胡萝卜 <b data-amount="2">×2</b></span><span>药草 <b data-amount="1">×1</b></span></div><p>香草让蔬菜更清甜。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>雪岭鱼汤<em></em></h3>
+      <div class="needs"><span>鲜鱼 <b data-amount="1">×1</b></span><span>胡萝卜 <b data-amount="1">×1</b></span><span>香料 <b data-amount="1">×1</b></span></div><p>一道驱寒的老菜。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>安神露<em> ×2</em></h3>
+      <div class="needs"><span>红莓 <b data-amount="2">×2</b></span><span>药草 <b data-amount="2">×2</b></span><span>蜂蜜 <b data-amount="1">×1</b></span></div><p>舒缓惊惧，恢复 45 心神。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>星盘<em></em></h3>
+      <div class="needs"><span>石砖 <b data-amount="2">×2</b></span><span>星晶 <b data-amount="3">×3</b></span><span>金粒 <b data-amount="2">×2</b></span></div><p>用星晶绘制符咒和护符。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>单件</span></div>
+      <h3>月华杖<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="4">×4</b></span><span>金粒 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="3">×3</b></span></div><p>远距离打出冰星，减慢敌人行动。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>单件</span></div>
+      <h3>归心符<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="5">×5</b></span><span>金粒 <b data-amount="3">×3</b></span><span>蛛丝 <b data-amount="2">×2</b></span></div><p>倒下时消耗护符，就地重生。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>可批量</span></div>
+      <h3>归乡符<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="1">×1</b></span><span>青羽 <b data-amount="1">×1</b></span></div><p>返回地面营火或河湾。只能用一次。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>可批量</span></div>
+      <h3>定光符<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="1">×1</b></span><span>松脂 <b data-amount="1">×1</b></span></div><p>短时间发出宁静的光，照亮周围。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>可批量</span></div>
+      <h3>凝霜符<em></em></h3>
+      <div class="needs"><span>冰块 <b data-amount="2">×2</b></span><span>星晶 <b data-amount="1">×1</b></span></div><p>冻结附近敌人并降温。</p></article>
+<article class="card" data-group="灵术">
+      <div class="tag">灵术 &nbsp; / &nbsp; 星盘<span>可批量</span></div>
+      <h3>焰心符<em></em></h3>
+      <div class="needs"><span>木炭 <b data-amount="2">×2</b></span><span>星晶 <b data-amount="1">×1</b></span></div><p>掀起一圈烈焰，驱散敌人。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>炉烤面包<em> ×2</em></h3>
+      <div class="needs"><span>谷粉 <b data-amount="2">×2</b></span><span>鸡蛋 <b data-amount="1">×1</b></span></div><p>驿馆的招牌早餐。</p></article>
+<article class="card" data-group="食物">
+      <div class="tag">食物 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>肉干<em></em></h3>
+      <div class="needs"><span>生肉 <b data-amount="1">×1</b></span><span>香料 <b data-amount="1">×1</b></span></div><p>远行的好伴侣。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>木蜂箱<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>蜂蜜 <b data-amount="2">×2</b></span><span>干草 <b data-amount="3">×3</b></span></div><p>靠近野花和花树能更快酿蜜。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 锻造炉<span>安放</span></div>
+      <h3>避雷针<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="2">×2</b></span><span>石砖 <b data-amount="1">×1</b></span><span>齿轮 <b data-amount="1">×1</b></span></div><p>保护十二米内的营地，收集雷电凝成星晶。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>集雨桶<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>雨天蓄水供田地浇灌。也能消耗冰块制水。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>鸡舍<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>干草 <b data-amount="4">×4</b></span><span>鸡蛋 <b data-amount="1">×1</b></span></div><p>用菜籽喂鸡，收获鸡蛋与羽毛。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>栅栏门<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="3">×3</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>可开关的营门，关闭时挡住野兽。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>石墙<em></em></h3>
+      <div class="needs"><span>石砖 <b data-amount="1">×1</b></span><span>石块 <b data-amount="1">×1</b></span></div><p>比木栅栏更牢固的营防，可用石块加固。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 织机<span>安放</span></div>
+      <h3>凉篷<em></em></h3>
+      <div class="needs"><span>细布 <b data-amount="2">×2</b></span><span>草绳 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="4">×4</b></span></div><p>避雨遮阳。篷下比周围更凉爽。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>百鸟笼<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="6">×6</b></span><span>蛛丝 <b data-amount="2">×2</b></span><span>青羽 <b data-amount="1">×1</b></span></div><p>用菜籽引来候鸟，收集羽毛和树种。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 徒手<span>安放</span></div>
+      <h3>稻草人<em></em></h3>
+      <div class="needs"><span>木材 <b data-amount="1">×1</b></span><span>干草 <b data-amount="6">×6</b></span><span>草绳 <b data-amount="1">×1</b></span></div><p>护住六米内的作物，让收成增加两份。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>磨刀架<em></em></h3>
+      <div class="needs"><span>石块 <b data-amount="6">×6</b></span><span>木板 <b data-amount="2">×2</b></span><span>齿轮 <b data-amount="1">×1</b></span></div><p>用燧石修理手持工具或武器的耐久。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 星盘<span>安放</span></div>
+      <h3>月光泉<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="3">×3</b></span><span>石砖 <b data-amount="2">×2</b></span><span>金粒 <b data-amount="1">×1</b></span></div><p>消耗星晶唤起月光，抚慰心神。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>风车磨坊<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="3">×3</b></span><span>齿轮 <b data-amount="1">×1</b></span><span>细布 <b data-amount="2">×2</b></span></div><p>磨碎玉米得到做面包和点心的谷粉。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>山野小屋<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="4">×4</b></span><span>石砖 <b data-amount="3">×3</b></span><span>细布 <b data-amount="2">×2</b></span><span>齿轮 <b data-amount="1">×1</b></span></div><p>保温遮雨，彻夜亮灯，可以设为归处并休息。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>林间信筒<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="3">×3</b></span><span>铜星 <b data-amount="1">×1</b></span></div><p>从自己的营地接取、交付村民委托。</p></article>
+<article class="card" data-group="家园">
+      <div class="tag">家园 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>玻璃温室<em></em></h3>
+      <div class="needs"><span>星晶 <b data-amount="3">×3</b></span><span>石砖 <b data-amount="2">×2</b></span><span>齿轮 <b data-amount="1">×1</b></span></div><p>冬季也能迅速种菜，丰收更多。</p></article>
+<article class="card" data-group="精工">
+      <div class="tag">精工 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>猎牙刃<em></em></h3>
+      <div class="needs"><span>兽牙 <b data-amount="4">×4</b></span><span>蛛丝 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="2">×2</b></span></div><p>兽牙磨成的利刃，挥击间隔更短。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>菜籽<em> ×2</em></h3>
+      <div class="needs"><span>胡萝卜 <b data-amount="1">×1</b></span></div><p>在田圃播种。</p></article>
+<article class="card" data-group="随身">
+      <div class="tag">随身 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>腐肥<em> ×2</em></h3>
+      <div class="needs"><span>红菇 <b data-amount="2">×2</b></span><span>干草 <b data-amount="1">×1</b></span></div><p>腐烂的食物。可给田圃施肥。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>红顶牧棚<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="3">×3</b></span><span>干草 <b data-amount="5">×5</b></span><span>草绳 <b data-amount="2">×2</b></span></div><p>最多照料六只动物。清晨喂养、收获和繁育。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>长食槽<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="3">×3</b></span></div><p>在牧棚六米内放置，储草容量从 12 份增至 36 份。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>牧铃<em></em></h3>
+      <div class="needs"><span>金粒 <b data-amount="1">×1</b></span><span>草绳 <b data-amount="1">×1</b></span><span>树枝 <b data-amount="2">×2</b></span></div><p>手持牧铃，用一份草料领一只牛、羊、鸡或鸭回家。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 徒手<span>可批量</span></div>
+      <h3>草料<em> ×4</em></h3>
+      <div class="needs"><span>干草 <b data-amount="2">×2</b></span><span>菜籽 <b data-amount="1">×1</b></span></div><p>招引动物与清晨饲喂。放进红顶牧棚。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>单件</span></div>
+      <h3>木梳<em></em></h3>
+      <div class="needs"><span>树枝 <b data-amount="2">×2</b></span><span>青羽 <b data-amount="2">×2</b></span><span>干草 <b data-amount="1">×1</b></span></div><p>在牧棚为动物梳毛，下一次喂饱后增产。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>搅乳桶<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="1">×1</b></span><span>草绳 <b data-amount="2">×2</b></span><span>树枝 <b data-amount="2">×2</b></span></div><p>在桶旁手作黄油。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 木工台<span>安放</span></div>
+      <h3>熟成架<em></em></h3>
+      <div class="needs"><span>木板 <b data-amount="2">×2</b></span><span>石砖 <b data-amount="1">×1</b></span><span>细布 <b data-amount="1">×1</b></span></div><p>消耗牛乳和香料，做经得起远行的干酪。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 搅乳桶<span>可批量</span></div>
+      <h3>黄油<em></em></h3>
+      <div class="needs"><span>牛乳 <b data-amount="1">×1</b></span></div><p>温软的牛乳香。和面包搭配更好。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 熟成架<span>可批量</span></div>
+      <h3>干酪<em></em></h3>
+      <div class="needs"><span>牛乳 <b data-amount="2">×2</b></span><span>香料 <b data-amount="1">×1</b></span></div><p>适合带去远方的乳食，十分耐放。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 火堆<span>可批量</span></div>
+      <h3>香煎酪面包<em></em></h3>
+      <div class="needs"><span>干酪 <b data-amount="1">×1</b></span><span>黄油 <b data-amount="1">×1</b></span><span>炉烤面包 <b data-amount="1">×1</b></span></div><p>酥脆的金色面包，走一整天都不饿。</p></article>
+<article class="card" data-group="牧场">
+      <div class="tag">牧场 &nbsp; / &nbsp; 炖锅<span>可批量</span></div>
+      <h3>野莓蛋羹<em></em></h3>
+      <div class="needs"><span>鸡蛋 <b data-amount="1">×1</b></span><span>红莓 <b data-amount="2">×2</b></span><span>牛乳 <b data-amount="1">×1</b></span></div><p>牧场的午后小点，安抚心神。</p></article></div>
+</section>
+<section id="save"><span class="overline">09 &nbsp; 暂别山谷</span><h2>保存旅途，准备下一次回来</h2>
+<div class="split">
+<div><h3>倒下之后</h3><p><strong>漫游</strong> 的消耗和威胁都轻些，倒下也会保留随身物品。</p><p><strong>远行</strong> 适合标准生存。倒下后在营地或出发处醒来，装备和灯芯保留。按地图上的遗物标记回去拿行囊。若在地下倒下，记得先回到地下。</p><p><strong>孤灯</strong> 消耗更高，受到的伤害更重。没有佩戴归心符就倒下，旅途将永久结束。出发前检查护符栏。</p></div>
+<div><h3>三份独立存档</h3><p>按 <kbd>F5</kbd> 立即保存。清晨、睡醒、关键事件、由暂停返回封面和正常退出也会保存。每隔一段游玩时间会自动保存。新旅途覆盖已有的槽位时会要求确认。</p>
+<p>退出游戏后，在资源管理器地址栏输入 <code>%APPDATA%\Foldlight</code>，将整个目录复制到安全的位置。三份进度名为 <code>valley1.sav</code> 到 <code>valley3.sav</code>，设置和跨旅途印记在 <code>preferences.cfg</code>。主档损坏时，游戏会寻找可用备份。孤灯结局和确认覆写会移除该槽位的旧备份。</p></div>
+</div>
+<details><summary>文字不清晰、视角不舒服，或想换按键</summary><p>按 F11 切换全屏。设置中可把景深降到零，关闭受击震动，调低音乐和效果音量，或选择轻量画质。游戏允许设置自动装备、长按采集、交互与旅途提示、帧率显示。按键页可改 18 项常用操作，两个可改键冲突时会交换。Esc、回车、数字等系统操作保留。</p></details>
+<details><summary>运行前要检查什么</summary><p>本版本面向 Windows x64、键盘与鼠标，使用 Godot 4.8 Forward+ 渲染。请先解压，让 Foldlight.exe 和 Foldlight.pck 保持在同一目录。显示器建议至少 1280 × 720，窗口下限 960 × 540。首次进入时会准备图形资源。开发测试环境使用 Vulkan 独立显卡，其他显卡表现会有差异。</p><p>游玩时无需联网或安装编辑器。若程序无法启动，可以在 %APPDATA%\Foldlight\logs 查找运行日志并确认显卡驱动支持所用渲染器。游戏界面的帮助可在标题页打开。</p></details>
+<aside>这本手册随版本 0.9.3 生成。物品图鉴含 104 种物品，谷中和洞窟有 35 种动物、精怪与敌人，还有十二位收信人。截图来自游戏实机，部分场景为演示预先安排。图片存放于本页旁的 screens 文件夹。</aside>
+</section>
+</main>
+<footer><div class="wrap"><span>折野长灯　/　F O L D L I G H T　·　河谷旅行手册</span><a href="#top">回到桥边　↑</a></div></footer>
+<script>
+const find=id=>document.getElementById(id);
+const query=find('query'), group=find('group'), results=find('results');
+const cards=Array.from(document.querySelectorAll('#list article')).map(node=>({node,group:node.dataset.group,text:node.textContent.replace(/\s+/g,'').toLowerCase()}));
+function filterCards(){
+ const words=query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ let total=0;
+ for(const card of cards){
+   const match=(!group.value||card.group===group.value)&&words.every(word=>card.text.includes(word));
+   card.node.hidden=!match;
+   if(match)total++;
+ }
+ results.textContent=total===cards.length?'全部 '+total+' 张配方':total?'找到 '+total+' 张配方，共 '+cards.length+' 张':'没有符合条件的手作配方。换个词，或在营地一章查看炖锅组合。';
+}
+query.addEventListener('input',filterCards);
+group.addEventListener('change',filterCards);
+find('reset').addEventListener('click',()=>{query.value='';group.value='';filterCards();query.focus()});
+filterCards();
+const chapters=[...document.querySelectorAll('main section')];
+const links=[...document.querySelectorAll('nav a')];
+function active(){
+ let id='top';for(const section of chapters){if(section.getBoundingClientRect().top<125)id=section.id}
+ for(const link of links)link.classList.toggle('active',link.hash==='#'+id);
+}
+window.addEventListener('scroll',active,{passive:true});active();
+</script>
+</body></html>

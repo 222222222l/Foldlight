@@ -1,0 +1,31 @@
+Duration: 00:01:41.30, start: 0.000000, bitrate: 13322 kb/s
+Chapter #0:0: start 0.000000, end 3.500000
+Chapter #0:1: start 3.500000, end 8.466667
+Chapter #0:2: start 8.466667, end 11.933333
+Chapter #0:3: start 11.933333, end 19.800000
+Chapter #0:4: start 19.800000, end 23.100000
+Chapter #0:5: start 23.100000, end 25.833333
+Chapter #0:6: start 25.833333, end 30.833333
+Chapter #0:7: start 30.833333, end 34.766667
+Chapter #0:8: start 34.766667, end 38.033333
+Chapter #0:9: start 38.033333, end 40.933333
+Chapter #0:10: start 40.933333, end 44.133333
+Chapter #0:11: start 44.133333, end 46.300000
+Chapter #0:12: start 46.300000, end 51.033333
+Chapter #0:13: start 51.033333, end 53.733333
+Chapter #0:14: start 53.733333, end 57.733333
+Chapter #0:15: start 57.733333, end 61.033333
+Chapter #0:16: start 61.033333, end 63.600000
+Chapter #0:17: start 63.600000, end 66.433333
+Chapter #0:18: start 66.433333, end 72.966667
+Chapter #0:19: start 72.966667, end 76.400000
+Chapter #0:20: start 76.400000, end 80.000000
+Chapter #0:21: start 80.000000, end 83.633333
+Chapter #0:22: start 83.633333, end 95.733333
+Chapter #0:23: start 95.733333, end 101.300000
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 13116 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 196 kb/s (default)
+Stream #0:2[0x3](zho): Subtitle: mov_text (tx3g / 0x67337874), 0 kb/s (default)
+mean_volume: -21.7 dB
+max_volume: -1.9 dB
+frame= 3039 fps=1019 q=-0.0 Lsize=N/A time=00:01:41.30 bitrate=N/A speed=  34x elapsed=0:00:02.98

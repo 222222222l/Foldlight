@@ -1,0 +1,186 @@
+{
+	"device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+	"samples": [
+		{
+			"new_and_save": 61.28,
+			"unit": "ms"
+		},
+		{
+			"draw_calls": 806,
+			"fps": 168.0,
+			"frames": 205,
+			"gpu_mb": 332,
+			"max_ms": 7.42,
+			"median_ms": 5.83,
+			"nodes": 2350,
+			"p95_ms": 6.67,
+			"p99_ms": 7.3,
+			"scene": "village"
+		},
+		{
+			"draw_calls": 807,
+			"fps": 170.4,
+			"frames": 205,
+			"gpu_mb": 332,
+			"max_ms": 11.97,
+			"median_ms": 5.72,
+			"nodes": 2305,
+			"p95_ms": 6.62,
+			"p99_ms": 7.6,
+			"scene": "bridge_walk"
+		},
+		{
+			"draw_calls": 679,
+			"fps": 191.9,
+			"frames": 205,
+			"gpu_mb": 332,
+			"max_ms": 6.73,
+			"median_ms": 5.12,
+			"nodes": 2216,
+			"p95_ms": 5.94,
+			"p99_ms": 6.33,
+			"scene": "rain"
+		},
+		{
+			"draw_calls": 882,
+			"fps": 152.8,
+			"frames": 205,
+			"gpu_mb": 333,
+			"max_ms": 8.68,
+			"median_ms": 6.42,
+			"nodes": 2398,
+			"p95_ms": 7.55,
+			"p99_ms": 7.79,
+			"scene": "night"
+		},
+		{
+			"draw_calls": 739,
+			"fps": 164.5,
+			"frames": 205,
+			"gpu_mb": 333,
+			"max_ms": 7.14,
+			"median_ms": 6.02,
+			"nodes": 2178,
+			"p95_ms": 6.76,
+			"p99_ms": 6.98,
+			"scene": "snow"
+		},
+		{
+			"draw_calls": 578,
+			"fps": 217.1,
+			"frames": 205,
+			"gpu_mb": 332,
+			"max_ms": 5.83,
+			"median_ms": 4.54,
+			"nodes": 2239,
+			"p95_ms": 5.19,
+			"p99_ms": 5.35,
+			"scene": "desert"
+		},
+		{
+			"draw_calls": 432,
+			"fps": 255.3,
+			"frames": 205,
+			"gpu_mb": 332,
+			"max_ms": 4.55,
+			"median_ms": 3.89,
+			"nodes": 1224,
+			"p95_ms": 4.12,
+			"p99_ms": 4.47,
+			"scene": "caves"
+		},
+		{
+			"draw_calls": 807,
+			"fps": 169.4,
+			"frames": 205,
+			"gpu_mb": 246,
+			"max_ms": 8.38,
+			"median_ms": 5.75,
+			"nodes": 2346,
+			"p95_ms": 6.63,
+			"p99_ms": 7.71,
+			"scene": "village_quality_0"
+		},
+		{
+			"draw_calls": 807,
+			"fps": 167.8,
+			"frames": 205,
+			"gpu_mb": 366,
+			"max_ms": 8.77,
+			"median_ms": 5.87,
+			"nodes": 2334,
+			"p95_ms": 6.85,
+			"p99_ms": 7.41,
+			"scene": "village_quality_2"
+		},
+		{
+			"unit": "ms",
+			"write_slot_0": 17.4
+		},
+		{
+			"unit": "ms",
+			"write_slot_1": 14.76
+		},
+		{
+			"unit": "ms",
+			"write_slot_2": 15.42
+		},
+		{
+			"read_slot": 14.74,
+			"unit": "ms"
+		},
+		{
+			"map_first": 10.04,
+			"unit": "ms"
+		},
+		{
+			"map_repeat": 0.01,
+			"unit": "ms"
+		},
+		{
+			"map_from_scratch": 19.94,
+			"unit": "ms"
+		},
+		{
+			"path_(-7.0, -10.0)_8": 2.41,
+			"unit": "ms"
+		},
+		{
+			"path_(15.0, -12.0)_6": 3.66,
+			"unit": "ms"
+		},
+		{
+			"path_(-7.0, 2.0)_3": 1.11,
+			"unit": "ms"
+		},
+		{
+			"path_(20.0, 8.0)_3": 3.14,
+			"unit": "ms"
+		},
+		{
+			"draw_calls": 647,
+			"fps": 233.7,
+			"frames": 205,
+			"gpu_mb": 334,
+			"max_ms": 5.11,
+			"median_ms": 4.23,
+			"nodes": 640,
+			"p95_ms": 4.62,
+			"p99_ms": 4.97,
+			"scene": "sea_lane"
+		},
+		{
+			"draw_calls": 560,
+			"fps": 214.0,
+			"frames": 205,
+			"gpu_mb": 334,
+			"max_ms": 5.52,
+			"median_ms": 4.63,
+			"nodes": 688,
+			"p95_ms": 5.0,
+			"p99_ms": 5.15,
+			"scene": "port"
+		}
+	],
+	"size": "(1440, 810)"
+}

@@ -1,0 +1,11 @@
+game/.godot/
+build/
+work/
+*.mp4
+*.tmp
+*.log
+!docs/checks/*.log
+__pycache__/
+*.pyc
+game/override.cfg
+game/export_credentials.cfg

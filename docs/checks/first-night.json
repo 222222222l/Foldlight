@@ -1,0 +1,488 @@
+{
+	"checks": 1056,
+	"failed": 0,
+	"passes": 48,
+	"samples": [
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "禾苗",
+			"hp": 120.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.45,
+			"seed": 2026
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 89.7,
+			"hero": "榛叔",
+			"hp": 165.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.0,
+			"seed": 2645
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 80.3,
+			"hero": "茉莉",
+			"hp": 105.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 3264
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 90.3,
+			"hero": "石榴",
+			"hp": 150.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 3883
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 130.3,
+			"hero": "米洛",
+			"hp": 130.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 4502
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "红绒",
+			"hp": 135.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 5121
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "苏婆",
+			"hp": 95.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 5740
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "泊舟",
+			"hp": 140.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 6359
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "小雪",
+			"hp": 140.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.45,
+			"seed": 6978
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "沙祈",
+			"hp": 125.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 7597
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "柚子",
+			"hp": 115.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 8216
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 60.3,
+			"hero": "星砚",
+			"hp": 90.0,
+			"season": "金秋",
+			"seconds_to_fire": 3.52,
+			"seed": 8835
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "禾苗",
+			"hp": 120.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.45,
+			"seed": 9454
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 89.7,
+			"hero": "榛叔",
+			"hp": 165.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.0,
+			"seed": 10073
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 80.3,
+			"hero": "茉莉",
+			"hp": 105.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 10692
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 90.3,
+			"hero": "石榴",
+			"hp": 150.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 11311
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 130.3,
+			"hero": "米洛",
+			"hp": 130.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.45,
+			"seed": 11930
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "红绒",
+			"hp": 135.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 12549
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "苏婆",
+			"hp": 95.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 13168
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "泊舟",
+			"hp": 140.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 13787
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "小雪",
+			"hp": 140.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 14406
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "沙祈",
+			"hp": 125.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 15025
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "柚子",
+			"hp": 115.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 15644
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 60.3,
+			"hero": "星砚",
+			"hp": 90.0,
+			"season": "深冬",
+			"seconds_to_fire": 3.52,
+			"seed": 16263
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "禾苗",
+			"hp": 120.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.37,
+			"seed": 16882
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 89.7,
+			"hero": "榛叔",
+			"hp": 165.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.0,
+			"seed": 17501
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 80.3,
+			"hero": "茉莉",
+			"hp": 105.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 18120
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 90.3,
+			"hero": "石榴",
+			"hp": 150.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 18739
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 130.3,
+			"hero": "米洛",
+			"hp": 130.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 19358
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "红绒",
+			"hp": 135.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 19977
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "苏婆",
+			"hp": 95.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 20596
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "泊舟",
+			"hp": 140.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 21215
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "小雪",
+			"hp": 140.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 21834
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "沙祈",
+			"hp": 125.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 22453
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "柚子",
+			"hp": 115.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 23072
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 60.3,
+			"hero": "星砚",
+			"hp": 90.0,
+			"season": "芳春",
+			"seconds_to_fire": 3.52,
+			"seed": 23691
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "禾苗",
+			"hp": 120.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.45,
+			"seed": 24310
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 89.7,
+			"hero": "榛叔",
+			"hp": 165.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.0,
+			"seed": 24929
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 80.3,
+			"hero": "茉莉",
+			"hp": 105.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 25548
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 90.3,
+			"hero": "石榴",
+			"hp": 150.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 26167
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 130.3,
+			"hero": "米洛",
+			"hp": 130.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 26786
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "红绒",
+			"hp": 135.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 27405
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "苏婆",
+			"hp": 95.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 28024
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "泊舟",
+			"hp": 140.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 28643
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 95.3,
+			"hero": "小雪",
+			"hp": 140.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 29262
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 85.3,
+			"hero": "沙祈",
+			"hp": 125.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.45,
+			"seed": 29881
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 75.3,
+			"hero": "柚子",
+			"hp": 115.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 30500
+		},
+		{
+			"day": 2,
+			"deaths": 0,
+			"food": 60.3,
+			"hero": "星砚",
+			"hp": 90.0,
+			"season": "炎夏",
+			"seconds_to_fire": 3.52,
+			"seed": 31119
+		}
+	],
+	"ticks": 73440
+}

@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4060 Laptop GPU
+
+PASS | cover
+PASS | new to heroes
+PASS | choose doctor
+PASS | world settings
+PASS | seed input
+PASS | enter valley
+PASS | bag pauses
+PASS | timer stops while open
+PASS | visible target sticks
+PASS | visible target flint
+PASS | gather from scene
+PASS | C opens crafting
+PASS | craft and equip
+world target grass at (1022.557, 484.1574), actual grass
+world target tree at (1018.984, 282.7324), actual tree
+PASS | chop wood
+PASS | building ghost
+PASS | build campfire
+PASS | saved game metadata
+PASS | map open
+PASS | waypoint on map
+PASS | esc pauses
+PASS | return to menu
+PASS | resume same run
+INPUT CHECKS 22 failed false
